@@ -9,7 +9,6 @@
 
 ### 협업 전략 (브랜치 구조와 분업하기, 의존적인 작업하기)
 
-|git flow|
 
 ![image.png](https://hackmd.io/_uploads/BkqiYQI7T.png)
 
