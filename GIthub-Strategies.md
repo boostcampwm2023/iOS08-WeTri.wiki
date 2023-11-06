@@ -43,8 +43,10 @@
 
 - 커밋명은 아래와 같이 작성합니다.
 ```
-feat: Implement A from B
+<type>: Implement A from B
 ```
+
+- type은 아래와 같습니다.
 
 | Type Name | Context                                               |
 | :-------: | :---------------------------------------------------- |
