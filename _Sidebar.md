@@ -10,3 +10,5 @@
 - [Ground rule](https://github.com/boostcampwm2023/iOS08-GeulWoll/wiki/Ground-Rule)
 
 ---
+
+### 🤝🏻 Meetings
