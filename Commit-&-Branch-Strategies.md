@@ -17,14 +17,14 @@
 
 ![image.png](https://hackmd.io/_uploads/BkqiYQI7T.png)
 
-`iOS, BE 폴더 분리`
-`feature/ios/*`
-`feature/ios/TAS-304`
-`feature/be/*`
-`feature/be/TAS-404`
-`release`
+- git flow를 사용합니다.
+- `develop`에서 `feature`를 분리할 때 **`feature/역할명/*`** 으로 작성합니다.
+- `feature/ios/*`
+- `feature/ios/TAS-304`
+- `feature/be/*`
+- `feature/be/TAS-404`
+- `release`
 `hotfixes/`
-`mater`
 
 
 - merge 전략
