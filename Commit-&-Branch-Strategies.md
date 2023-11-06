@@ -18,13 +18,16 @@
 ![image.png](https://hackmd.io/_uploads/BkqiYQI7T.png)
 
 - git flow를 사용합니다.
+  - `main`: 배포 목적으로 사용하는 브랜치입니다.
+  - `release`: 기능을 ...
+  - `hotfixes`
+  - `develop`
+  - `feature`
+  
 - `develop`에서 `feature`를 분리할 때 **`feature/역할명/*`** 으로 작성합니다.
-- `feature/ios/*`
-- `feature/ios/TAS-304`
-- `feature/be/*`
-- `feature/be/TAS-404`
-- `release`
-`hotfixes/`
+  - e.g. `feature/ios/*`, `feature/be/*`
+- `feature`를 분리할 때 Notion Task 번호로 브랜치를 작성합니다.
+  - e.g. `feature/ios/GWL-2`, `feature/be/GWL-124`
 
 
 - merge 전략
@@ -55,9 +58,6 @@ feat: Implement A from B
 | refactor | 코드 리팩토링에 대한 커밋 |
 | test | 테스트 코드 수정에 대한 커밋 |
 | perf | 성능 개선에 대한 커밋 |
-
-
-<br/>
 
 ### 이슈 템플릿
 
