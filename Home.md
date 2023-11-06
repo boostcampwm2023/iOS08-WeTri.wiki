@@ -7,12 +7,6 @@
 | <img src="https://github.com/JongPyoAhn.png" width=400px alt="안종표"/> | <img src="https://github.com/MaraMincho.png" width=400px alt="정다함"/> | <img src="https://github.com/WhiteHyun.png" width=400px alt="홍승현"/> | <img src="https://github.com/sjy982.png" width=400px alt="신정용"/> | <img src="https://github.com/wonholim.png" width=400px alt="임원호"/> |
 | [S020_안종표](https://github.com/JongPyoAhn) | [S035_정다함](https://github.com/MaraMincho) | [S043_홍승현](https://github.com/WhiteHyun) | [J078_신정용](https://github.com/sjy982) | [J130_임원호](https://github.com/wonholim) |
 
-## 기획/디자인 링크
-
-- [🎨 Design](https://www.figma.com/file/mdQjWE77tukzn1JKtXVJNX/%EA%B8%80%EC%9B%94(%E6%96%87)?type=design&node-id=0%3A1&mode=design&t=YAotwISE8RGkzl89-1)
-- [📋 기획](https://www.figma.com/file/VG6aMYpY004mrYELzuKDIu/%EA%B8%80%EC%9B%94(%E6%96%87)-%EA%B8%B0%ED%9A%8D?type=whiteboard&node-id=0%3A1&t=zc7KJZIA2KOUsUcr-1)
-
-
 
 ### 협업 전략 (브랜치 구조와 분업하기, 의존적인 작업하기)
 
