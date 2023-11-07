@@ -8,7 +8,7 @@
 ### ⚖️ Rules
 
 - [Ground rule](https://github.com/boostcampwm2023/iOS08-GeulWoll/wiki/Ground-Rule)
-- [Github Rule](https://github.com/boostcampwm2023/iOS08-GeulWoll/wiki/Commit-&-Branch-Strategies)
+- [Github Rule](https://github.com/boostcampwm2023/iOS08-GeulWoll/wiki/Github-Strategies)
 
 ---
 
