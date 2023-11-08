@@ -8,6 +8,17 @@
 | [S020_안종표](https://github.com/JongPyoAhn) | [S035_정다함](https://github.com/MaraMincho) | [S043_홍승현](https://github.com/WhiteHyun) | [J078_신정용](https://github.com/sjy982) | [J130_임원호](https://github.com/wonholim) |
 
 
-### 회의록
+## 🔨 기술 공유
 
-TODO
+### BackEnd
+
+...
+
+### iOS
+
+- [Tuist를 활용한 install external Library Static or Dynamic](https://www.notion.so/geul-woll/Tuist-install-external-Library-Static-or-Dynamic-1931e1d134a844b8b00d805e19288213?pvs=4)
+- [Tuist에 SceneDelegate 추가하기](https://www.notion.so/geul-woll/Tuist-SceneDelegate-0ca386d9eb8f4cfb9675c6f49c5ca8b3?pvs=4)
+- [Tuist에서 Project를 정상 작성했는데, Source 폴더가 안보인다면?](https://www.notion.so/geul-woll/Tuist-Project-Source-7b7d6c64fd7a4e7b9bc8818671ef7c13?pvs=4)
+
+### 📝 회의록
+
