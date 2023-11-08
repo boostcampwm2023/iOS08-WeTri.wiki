@@ -14,4 +14,50 @@
 
 ### 🤝🏻 Meetings
 
-.
+#### Week 1️⃣
+
+- [📕 Day1](https://github.com/boostcampwm2023/iOS08-GeulWoll/wiki/Day-1)
+- [📗 Day2](https://github.com/boostcampwm2023/iOS08-GeulWoll/wiki/Day-2)
+- 📘 Day3
+- 📙 Day4
+- 📔 Day5
+
+#### Week 2️⃣
+
+- 📕 Day1
+- 📗 Day2
+- 📘 Day3
+- 📙 Day4
+- 📔 Day5
+
+#### Week 3️⃣
+
+- 📕 Day1
+- 📗 Day2
+- 📘 Day3
+- 📙 Day4
+- 📔 Day5
+
+#### Week 4️⃣
+
+- 📕 Day1
+- 📗 Day2
+- 📘 Day3
+- 📙 Day4
+- 📔 Day5
+
+#### Week 5️⃣
+
+- 📕 Day1
+- 📗 Day2
+- 📘 Day3
+- 📙 Day4
+- 📔 Day5
+
+#### Week 6️⃣
+
+- 📕 Day1
+- 📗 Day2
+- 📘 Day3
+- 📙 Day4
+- 📔 Day5
