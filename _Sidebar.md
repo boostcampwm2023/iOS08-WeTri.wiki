@@ -18,7 +18,7 @@
 
 - [📕 Day1](https://github.com/boostcampwm2023/iOS08-GeulWoll/wiki/Day-1)
 - [📗 Day2](https://github.com/boostcampwm2023/iOS08-GeulWoll/wiki/Day-2)
-- 📘 Day3
+- [📘 Day3](https://github.com/boostcampwm2023/iOS08-GeulWoll/wiki/Day-3)
 - 📙 Day4
 - 📔 Day5
 
