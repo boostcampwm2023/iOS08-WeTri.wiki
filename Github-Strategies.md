@@ -36,6 +36,7 @@
 #### `feature`에서 `develop`
 
 - `squash merge`를 사용합니다.
+- approve한 사람이 최소 **2명 이상**이어야 merge 가능합니다.
 
 
 
@@ -61,11 +62,3 @@
 |   test    | 테스트 코드 수정에 대한 커밋                          |
 |   perf    | 성능 개선에 대한 커밋                                 |
 
-
-
-### Issue Template
-
-
-
-
-<br/>
