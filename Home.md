@@ -8,6 +8,15 @@
 | [S020_안종표](https://github.com/JongPyoAhn) | [S035_정다함](https://github.com/MaraMincho) | [S043_홍승현](https://github.com/WhiteHyun) | [J078_신정용](https://github.com/sjy982) | [J130_임원호](https://github.com/wonholim) |
 
 
+## 주차별 발표 자료
+
+|                                               📋 Week1                                                |    📋 Week2     |    📋 Week3     |    📋 Week4     |    📋 Week5     |    📋 Week6     |
+| :---------------------------------------------------------------------------------------------------: | :-------------: | :-------------: | :-------------: | :-------------: | :-------------: |
+| [📣 Presentation](https://drive.google.com/file/d/1HNrulNGaRt5Q3ZpP5n7JJpVgXltpa_-P/view?usp=sharing) | 📣 Presentation | 📣 Presentation | 📣 Presentation | 📣 Presentation | 📣 Presentation |
+
+
+
+
 ## 🔨 기술 공유
 
 ### BackEnd
