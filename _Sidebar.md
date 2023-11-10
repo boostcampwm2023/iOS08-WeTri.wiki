@@ -20,7 +20,7 @@
 - [📗 Day2](https://github.com/boostcampwm2023/iOS08-GeulWoll/wiki/Day-2)
 - [📘 Day3](https://github.com/boostcampwm2023/iOS08-GeulWoll/wiki/Day-3)
 - [📙 Day4](https://github.com/boostcampwm2023/iOS08-WeTri/wiki/Day-4)
-- 📔 Day5
+- [📔 Day5](https://github.com/boostcampwm2023/iOS08-WeTri/wiki/Day-5)
 
 #### Week 2️⃣
 
