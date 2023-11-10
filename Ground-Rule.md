@@ -11,6 +11,13 @@
 - 온라인으로 진행
 - 필요시 오프라인 모임 가능, 사전 공지 필수
 
+### 📢 리뷰
+
+- Pn 룰을활용한 PR 코멘트(by [Bank Salad](https://blog.banksalad.com/tech/banksalad-code-review-culture/))
+  - P1: 꼭 반영해주세요 (Request changes)
+  - P2: 웬만하면 반영해 주세요 (Comment)
+  - P3: 그냥 사소한 의견입니다 (Approve)
+
 ## 🗣️ 소통
 
 - 스크럼 & 회의: Gather
