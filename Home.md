@@ -39,4 +39,5 @@
 | [📙 Day4](https://github.com/boostcampwm2023/iOS08-WeTri/wiki/Day-4)    | 📙 Day4  | 📙 Day4  | 📙 Day4  | 📙 Day4  | 📙 Day4  |
 | [📔 Day5](https://github.com/boostcampwm2023/iOS08-WeTri/wiki/Day-5)    | 📔 Day5  | 📔 Day5  | 📔 Day5  | 📔 Day5  | 📔 Day5  |
 
+### 🤔 회고록
 
