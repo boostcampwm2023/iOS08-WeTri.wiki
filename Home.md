@@ -21,7 +21,7 @@
 
 ### BackEnd
 - [타입스크립트 Decorator 이해하기](https://www.notion.so/geul-woll/57655b1c67fd4345899b71c1225a889e?pvs=4)
-- [Nest js 개념 정리](https://www.notion.so/geul-woll/a836be701639448284de47bfd63bc6b8?v=9831eceef20340aea3ef2d61a9ee9a3b)
+- [Nest js 개념 정리](https://www.notion.so/geul-woll/Nest-js-019872f52cb84712a0aa358f4378a6a5?pvs=4)
 
 ### iOS
 
