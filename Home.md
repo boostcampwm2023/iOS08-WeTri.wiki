@@ -20,7 +20,7 @@
 ## 🔨 기술 공유
 
 ### BackEnd
-
+- [타입스크립트 Decorator 이해하기](https://www.notion.so/geul-woll/57655b1c67fd4345899b71c1225a889e?pvs=4)
 ...
 
 ### iOS
