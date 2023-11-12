@@ -24,6 +24,7 @@
 - [Nest js 개념 정리](https://www.notion.so/geul-woll/Nest-js-019872f52cb84712a0aa358f4378a6a5?pvs=4)
 - [우리가 Nest를 사용해야 하는 이유](https://www.notion.so/geul-woll/Nest-7eb7e6c00d23487eafe96d96a51da529?pvs=4)
 - [우리가 TypeORM을 사용해야 하는 이유](https://www.notion.so/geul-woll/TypeORM-548a5d6f2ee34055ba30c61bac6958d3?pvs=4)
+- [CI/CD란?](https://www.notion.so/geul-woll/CI-CD-16e08d7a5bd241f0b04a0476d30c7e51?pvs=4)
 
 ### iOS
 
