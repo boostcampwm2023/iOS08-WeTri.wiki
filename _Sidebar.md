@@ -2,7 +2,7 @@
 
 - [🎨 Design](https://www.figma.com/file/mdQjWE77tukzn1JKtXVJNX/%EA%B8%80%EC%9B%94(%E6%96%87)?type=design&node-id=0%3A1&mode=design&t=YAotwISE8RGkzl89-1)
 - [📋 Planning](https://www.figma.com/file/VG6aMYpY004mrYELzuKDIu/%EA%B8%80%EC%9B%94(%E6%96%87)-%EA%B8%B0%ED%9A%8D?type=whiteboard&node-id=0%3A1&t=DxUhnNDlejW51yg6-1)
-- [🎙️ Backlog](https://geul-woll.notion.site/1f70dfb98bac47e398e492aff525458a?v=d9601fc852fb4a648a15e1afc84d8b9a&pvs=4)
+- [🎙️ Backlog](https://geul-woll.notion.site/088b4a4725284d019b41173c582b51ad?v=aa60870cf5a74c089b230dbeeeb5199d&pvs=4)
 ---
 
 ### ⚖️ Rules
