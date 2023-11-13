@@ -9,7 +9,7 @@
 
 - [Ground rule](https://github.com/boostcampwm2023/iOS08-GeulWoll/wiki/Ground-Rule)
 - [Github Rule](https://github.com/boostcampwm2023/iOS08-GeulWoll/wiki/Github-Strategies)
-- [iOS Convention](https://github.com/boostcampwm2023/iOS08-WeTri/wiki/iOS-Convention)
+- [iOS Code Convention](https://github.com/boostcampwm2023/iOS08-WeTri/wiki/iOS-Convention)
 
 ---
 
