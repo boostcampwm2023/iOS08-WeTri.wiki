@@ -47,4 +47,7 @@
 
 ### 🤔 회고록
 
+- [도전과 실패](https://jamievardy.tistory.com/221)
+
+
 ### 💻 ADR
