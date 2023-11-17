@@ -2,20 +2,16 @@
 
 ## 🙌 팀원 소개
 
-|        iOS        |          iOS          |         iOS          |           BE            |           BE             |
-|:------------------:|:-----------------------:|:----------------------:|:------------------:|:-------------------:|
+|                                   iOS                                   |                                   iOS                                   |                                  iOS                                   |                                 BE                                  |                                  BE                                   |
+| :---------------------------------------------------------------------: | :---------------------------------------------------------------------: | :--------------------------------------------------------------------: | :-----------------------------------------------------------------: | :-------------------------------------------------------------------: |
 | <img src="https://github.com/JongPyoAhn.png" width=400px alt="안종표"/> | <img src="https://github.com/MaraMincho.png" width=400px alt="정다함"/> | <img src="https://github.com/WhiteHyun.png" width=400px alt="홍승현"/> | <img src="https://github.com/sjy982.png" width=400px alt="신정용"/> | <img src="https://github.com/wonholim.png" width=400px alt="임원호"/> |
-| [S020_안종표](https://github.com/JongPyoAhn) | [S035_정다함](https://github.com/MaraMincho) | [S043_홍승현](https://github.com/WhiteHyun) | [J078_신정용](https://github.com/sjy982) | [J130_임원호](https://github.com/wonholim) |
-
+|              [S020\_안종표](https://github.com/JongPyoAhn)              |              [S035\_정다함](https://github.com/MaraMincho)              |              [S043\_홍승현](https://github.com/WhiteHyun)              |              [J078\_신정용](https://github.com/sjy982)              |              [J130\_임원호](https://github.com/wonholim)              |
 
 ## 주차별 발표 자료
 
-|    📋 Week1     |    📋 Week2     |    📋 Week3     |    📋 Week4     |    📋 Week5     |    📋 Week6     |
-| :-------------: | :-------------: | :-------------: | :-------------: | :-------------: | :-------------: |
+|                                               📋 Week1                                                |                                                                          📋 Week2                                                                          |    📋 Week3     |    📋 Week4     |    📋 Week5     |    📋 Week6     |
+| :---------------------------------------------------------------------------------------------------: | :--------------------------------------------------------------------------------------------------------------------------------------------------------: | :-------------: | :-------------: | :-------------: | :-------------: |
 | [📣 Presentation](https://drive.google.com/file/d/1HNrulNGaRt5Q3ZpP5n7JJpVgXltpa_-P/view?usp=sharing) | [📣 Presentation](https://docs.google.com/presentation/d/1L3v7wzR0EEExKerw726OpPLIRkctrHJK/edit?usp=sharing&ouid=108957873290631741050&rtpof=true&sd=true) | 📣 Presentation | 📣 Presentation | 📣 Presentation | 📣 Presentation |
-
-
-
 
 ## 🔨 기술 공유
 
@@ -28,7 +24,6 @@
 - [우리가 TypeORM을 사용해야 하는 이유](https://www.notion.so/geul-woll/TypeORM-548a5d6f2ee34055ba30c61bac6958d3?pvs=4)
 - [CI/CD란?](https://www.notion.so/geul-woll/CI-CD-16e08d7a5bd241f0b04a0476d30c7e51?pvs=4)
 
-
 ### iOS
 
 - [Tuist를 활용한 install external Library Static or Dynamic](https://www.notion.so/geul-woll/Tuist-install-external-Library-Static-or-Dynamic-1931e1d134a844b8b00d805e19288213?pvs=4)
@@ -39,17 +34,16 @@
 
 ### 📝 회의록
 
-|                                📋 Week1                                 | 📋 Week2 | 📋 Week3 | 📋 Week4 | 📋 Week5 | 📋 Week6 |
-| :---------------------------------------------------------------------: | :------: | :------: | :------: | :------: | :------: |
-| [📕 Day1](https://github.com/boostcampwm2023/iOS08-GeulWoll/wiki/Day-1) | [📕 Day1](https://github.com/boostcampwm2023/iOS08-WeTri/wiki/Day-6)  | 📕 Day1  | 📕 Day1  | 📕 Day1  | 📕 Day1  |
-| [📗 Day2](https://github.com/boostcampwm2023/iOS08-GeulWoll/wiki/Day-2) | [📗 Day2](https://github.com/boostcampwm2023/iOS08-WeTri/wiki/Day-7)  | 📗 Day2  | 📗 Day2  | 📗 Day2  | 📗 Day2  |
-| [📘 Day3](https://github.com/boostcampwm2023/iOS08-GeulWoll/wiki/Day-3) | 📘 Day3  | 📘 Day3  | 📘 Day3  | 📘 Day3  | 📘 Day3  |
-| [📙 Day4](https://github.com/boostcampwm2023/iOS08-WeTri/wiki/Day-4)    | 📙 Day4  | 📙 Day4  | 📙 Day4  | 📙 Day4  | 📙 Day4  |
-| [📔 Day5](https://github.com/boostcampwm2023/iOS08-WeTri/wiki/Day-5)    | 📔 Day5  | 📔 Day5  | 📔 Day5  | 📔 Day5  | 📔 Day5  |
+|                                📋 Week1                                 |                                 📋 Week2                                 | 📋 Week3 | 📋 Week4 | 📋 Week5 | 📋 Week6 |
+| :---------------------------------------------------------------------: | :----------------------------------------------------------------------: | :------: | :------: | :------: | :------: |
+| [📕 Day1](https://github.com/boostcampwm2023/iOS08-GeulWoll/wiki/Day-1) |   [📕 Day1](https://github.com/boostcampwm2023/iOS08-WeTri/wiki/Day-6)   | 📕 Day1  | 📕 Day1  | 📕 Day1  | 📕 Day1  |
+| [📗 Day2](https://github.com/boostcampwm2023/iOS08-GeulWoll/wiki/Day-2) |   [📗 Day2](https://github.com/boostcampwm2023/iOS08-WeTri/wiki/Day-7)   | 📗 Day2  | 📗 Day2  | 📗 Day2  | 📗 Day2  |
+| [📘 Day3](https://github.com/boostcampwm2023/iOS08-GeulWoll/wiki/Day-3) | [📘 Day3](https://github.com/boostcampwm2023/iOS08-GeulWoll/wiki/Day-8)  | 📘 Day3  | 📘 Day3  | 📘 Day3  | 📘 Day3  |
+|  [📙 Day4](https://github.com/boostcampwm2023/iOS08-WeTri/wiki/Day-4)   | [📙 Day4](https://github.com/boostcampwm2023/iOS08-GeulWoll/wiki/Day-9)  | 📙 Day4  | 📙 Day4  | 📙 Day4  | 📙 Day4  |
+|  [📔 Day5](https://github.com/boostcampwm2023/iOS08-WeTri/wiki/Day-5)   | [📔 Day5](https://github.com/boostcampwm2023/iOS08-GeulWoll/wiki/Day-10) | 📔 Day5  | 📔 Day5  | 📔 Day5  | 📔 Day5  |
 
 ### 🤔 회고록
 
 - [도전과 실패](https://jamievardy.tistory.com/221)
-
 
 ### 💻 ADR
