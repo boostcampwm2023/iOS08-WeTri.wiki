@@ -10,9 +10,9 @@
 
 ## 주차별 발표 자료
 
-|                                               📋 Week1                                                |    📋 Week2     |    📋 Week3     |    📋 Week4     |    📋 Week5     |    📋 Week6     |
-| :---------------------------------------------------------------------------------------------------: | :-------------: | :-------------: | :-------------: | :-------------: | :-------------: |
-| [📣 Presentation](https://drive.google.com/file/d/1HNrulNGaRt5Q3ZpP5n7JJpVgXltpa_-P/view?usp=sharing) | 📣 Presentation | 📣 Presentation | 📣 Presentation | 📣 Presentation | 📣 Presentation |
+|    📋 Week1     |    📋 Week2     |    📋 Week3     |    📋 Week4     |    📋 Week5     |    📋 Week6     |
+| :-------------: | :-------------: | :-------------: | :-------------: | :-------------: | :-------------: |
+| [📣 Presentation](https://drive.google.com/file/d/1HNrulNGaRt5Q3ZpP5n7JJpVgXltpa_-P/view?usp=sharing) | [📣 Presentation](https://docs.google.com/presentation/d/1L3v7wzR0EEExKerw726OpPLIRkctrHJK/edit?usp=sharing&ouid=108957873290631741050&rtpof=true&sd=true) | 📣 Presentation | 📣 Presentation | 📣 Presentation | 📣 Presentation |
 
 
 
