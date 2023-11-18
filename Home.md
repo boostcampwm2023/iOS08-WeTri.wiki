@@ -15,7 +15,7 @@
 
 ## 🔨 기술 공유
 
-### BackEnd
+### 💻 BackEnd
 
 - [타입스크립트 Decorator 이해하기](https://www.notion.so/geul-woll/57655b1c67fd4345899b71c1225a889e?pvs=4)
 - [Nest js 개념 정리](https://www.notion.so/geul-woll/Nest-js-019872f52cb84712a0aa358f4378a6a5?pvs=4)
@@ -24,7 +24,7 @@
 - [우리가 TypeORM을 사용해야 하는 이유](https://www.notion.so/geul-woll/TypeORM-548a5d6f2ee34055ba30c61bac6958d3?pvs=4)
 - [CI/CD란?](https://www.notion.so/geul-woll/CI-CD-16e08d7a5bd241f0b04a0476d30c7e51?pvs=4)
 
-### iOS
+### 📱 iOS
 
 - [Tuist를 활용한 install external Library Static or Dynamic](https://www.notion.so/geul-woll/Tuist-install-external-Library-Static-or-Dynamic-1931e1d134a844b8b00d805e19288213?pvs=4)
 - [Tuist에 SceneDelegate 추가하기](https://www.notion.so/geul-woll/Tuist-SceneDelegate-0ca386d9eb8f4cfb9675c6f49c5ca8b3?pvs=4)
