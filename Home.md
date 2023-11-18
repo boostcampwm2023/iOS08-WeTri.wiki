@@ -31,6 +31,7 @@
 - [Tuist에서 Project를 정상 작성했는데, Source 폴더가 안보인다면?](https://www.notion.so/geul-woll/Tuist-Project-Source-7b7d6c64fd7a4e7b9bc8818671ef7c13?pvs=4)
 - [TNCombineCocoa 구현 기행](https://geul-woll.notion.site/TNCombineCocoa-4d8dd06e1690442eae57d6bcfe6ce0db?pvs=4)
 - [Clean Architecture에 Builder 넣기를 실패하기까지..](https://www.notion.so/geul-woll/Clean-Architecture-Builder-b341486cae584c949dbe931a33847337?pvs=4)
+- [Tuist에서 swiftlint 사용을 위한 RootDirectory 설정](https://www.notion.so/geul-woll/Tuist-swiftlint-RootDirectory-6bf7d223e58e493f87e73c1f83e7fa07?pvs=4)
 - [Github Action과 tuist로 CI 구축하기](https://www.notion.so/geul-woll/Github-Action-tuist-test-6af479e56f3b4b808bbf064d3d051826?pvs=4)
 
 ### 📝 회의록
