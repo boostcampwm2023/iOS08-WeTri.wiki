@@ -68,7 +68,7 @@ custom_rules:
 ```
 
 
-###  swiftFormat 적용
+### ✅ swiftFormat 적용
 팀 내부에서 적용하면 좋을 것 같은 형식 위주로 구성했습니다!
 ```swift
 --swiftversion 5.9
