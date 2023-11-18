@@ -1,4 +1,4 @@
-#### swiftLint 적용
+### ✅ swiftLint 적용
 
 [airbnb의 코드 컨벤션](https://github.com/airbnb/swift)이 저희 모두가 생각하는 컨벤션 방향과 맞다고 판단하여 해당 Lint를 가져와서 사용하게 되었습니다!
 ```swift
@@ -68,7 +68,7 @@ custom_rules:
 ```
 
 
-#### swiftFormat 적용
+###  swiftFormat 적용
 팀 내부에서 적용하면 좋을 것 같은 형식 위주로 구성했습니다!
 ```swift
 --swiftversion 5.9
