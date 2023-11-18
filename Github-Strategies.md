@@ -1,4 +1,4 @@
-### Folder Strategy
+### 🗂️ Folder Strategy
 
 - 상위 폴더를 각각 분야별로 나눕니다.
 - gitignore를 통합으로 관리합니다.
@@ -14,7 +14,7 @@
     └── 📄 ...
 ```
 
-### Branch Strategy
+### 🤔 Branch Strategy
 
 ![image.png](https://hackmd.io/_uploads/BkqiYQI7T.png)
 
@@ -31,7 +31,7 @@
   - e.g. `feature/ios/GWL-2`, `feature/be/GWL-124`
 
 
-### Merge Strategy
+### 🤝 Merge Strategy
 
 #### `feature`에서 `develop`
 
@@ -40,7 +40,7 @@
 
 
 
-### Commit Strategy
+### 🥺 Commit Strategy
 
 - 커밋명은 아래와 같이 작성합니다.
 ```
