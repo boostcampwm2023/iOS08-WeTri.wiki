@@ -40,7 +40,7 @@
 | :---------------------------------------------------------------------: | :----------------------------------------------------------------------: | :------: | :------: | :------: | :------: |
 | [📕 Day1](https://github.com/boostcampwm2023/iOS08-GeulWoll/wiki/Day-1) |   [📕 Day1](https://github.com/boostcampwm2023/iOS08-WeTri/wiki/Day-6)   | [📕 Day1](https://github.com/boostcampwm2023/iOS08-WeTri/wiki/Day-11)  | 📕 Day1  | 📕 Day1  | 📕 Day1  |
 | [📗 Day2](https://github.com/boostcampwm2023/iOS08-GeulWoll/wiki/Day-2) |   [📗 Day2](https://github.com/boostcampwm2023/iOS08-WeTri/wiki/Day-7)   | [📗 Day2](https://github.com/boostcampwm2023/iOS08-WeTri/wiki/Day-12)  | 📗 Day2  | 📗 Day2  | 📗 Day2  |
-| [📘 Day3](https://github.com/boostcampwm2023/iOS08-GeulWoll/wiki/Day-3) | [📘 Day3](https://github.com/boostcampwm2023/iOS08-GeulWoll/wiki/Day-8)  | 📘 Day3  | 📘 Day3  | 📘 Day3  | 📘 Day3  |
+| [📘 Day3](https://github.com/boostcampwm2023/iOS08-GeulWoll/wiki/Day-3) | [📘 Day3](https://github.com/boostcampwm2023/iOS08-GeulWoll/wiki/Day-8)  | [📘 Day3](https://github.com/boostcampwm2023/iOS08-WeTri/wiki/Day-13)  | 📘 Day3  | 📘 Day3  | 📘 Day3  |
 |  [📙 Day4](https://github.com/boostcampwm2023/iOS08-WeTri/wiki/Day-4)   | [📙 Day4](https://github.com/boostcampwm2023/iOS08-GeulWoll/wiki/Day-9)  | 📙 Day4  | 📙 Day4  | 📙 Day4  | 📙 Day4  |
 |  [📔 Day5](https://github.com/boostcampwm2023/iOS08-WeTri/wiki/Day-5)   | [📔 Day5](https://github.com/boostcampwm2023/iOS08-GeulWoll/wiki/Day-10) | 📔 Day5  | 📔 Day5  | 📔 Day5  | 📔 Day5  |
 
