@@ -9,7 +9,7 @@
 - iOS와 Nest WS으로 서로 통신 되는지 확인 해보기
 - 와이어 샤크로 http에서 WS로 업글레이드 되는지 확인 → Goooood
 - 운동 기록 api 구현
-- oAuth, websocket, [[socket.io](http://socket.io/)](http://socket.io) 학습
+- oAuth, websocket, [socket.io](http://socket.io/) 학습
 
 ### 오늘 할 일
 
