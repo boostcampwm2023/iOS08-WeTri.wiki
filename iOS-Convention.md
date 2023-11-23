@@ -93,12 +93,12 @@ custom_rules:
 --enable docComments
 --enable isEmpty
 --enable markTypes
---enable sortedSwitchCases
+--enable sortSwitchCases
 --enable wrapEnumCases
 --enable wrapSwitchCases
+--guardelse "next-line"
 
 --disable wrapMultilineStatementBraces
 --disable andOperator
 --disable redundantReturn
-
 ```
