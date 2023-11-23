@@ -1,7 +1,7 @@
 ### ✅ swiftLint 적용
 
 [airbnb의 코드 컨벤션](https://github.com/airbnb/swift)이 저희 모두가 생각하는 컨벤션 방향과 맞다고 판단하여 해당 Lint를 가져와서 사용하게 되었습니다!
-```swift
+```yaml
 only_rules:
   - colon
   - fatal_error_message
@@ -18,6 +18,8 @@ only_rules:
   - void_return
   - unowned_variable_capture
   - custom_rules
+  - trailing_comma
+  - line_length
 
 excluded:
   - Carthage
@@ -28,6 +30,12 @@ colon:
   apply_to_dictionaries: false
 
 indentation: 2
+
+trailing_comma:
+  mandatory_comma: true
+  
+line_length:
+  warning: 150
 
 custom_rules:
   no_objcMembers:
@@ -64,7 +72,6 @@ custom_rules:
     - typeidentifier
     message: "Instead of using `@unchecked Sendable`, consider a safe alternative like a standard `Sendable` conformance or using `@preconcurrency import`. If you really must use `@unchecked Sendable`, you can add a `// swiftlint:disable:next no_unchecked_sendable` annotation with an explanation for how we know the type is thread-safe, and why we have to use @unchecked Sendable instead of Sendable. More explanation and suggested safe alternatives are available at https://github.com/airbnb/swift#unchecked-sendable."
     severity: error
-
 ```
 
 
