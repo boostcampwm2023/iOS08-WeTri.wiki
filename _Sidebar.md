@@ -37,7 +37,7 @@
 - [📗 Day2](https://github.com/boostcampwm2023/iOS08-WeTri/wiki/Day-12)
 - [📘 Day3](https://github.com/boostcampwm2023/iOS08-WeTri/wiki/Day-13)
 - [📙 Day4](https://github.com/boostcampwm2023/iOS08-WeTri/wiki/Day-14)
-- 📔 Day5
+- [📔 Day5](https://github.com/boostcampwm2023/iOS08-WeTri/wiki/Day-15)
 
 #### Week 4️⃣
 
