@@ -1,10 +1,3 @@
-# 📣 회의 안건
-
-- …
-- 내일 회의 안건 정하기
-
----
-
 # 📋 회의 내용
 
 ## **[팀 회고](https://www.figma.com/file/Cc61pm1Cr5I59StR71EDb0/%ED%8C%80-%ED%9A%8C%EA%B3%A0%EB%A1%9D?type=whiteboard&node-id=0%3A1&t=z37xypzuy6yM98zW-1)**
