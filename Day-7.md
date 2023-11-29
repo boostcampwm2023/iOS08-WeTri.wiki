@@ -44,3 +44,4 @@
 [Week2 멘토링 일지](https://www.notion.so/Week2-6098fd19997349dfa7e844e8fdb12441?pvs=21)
 
 ---
+![image](https://github.com/boostcampwm2023/iOS08-WeTri/assets/57972338/f498d245-1b19-47ae-8dd7-107fdbea90ed)
