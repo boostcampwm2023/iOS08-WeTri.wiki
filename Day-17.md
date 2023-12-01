@@ -18,7 +18,7 @@
 ### 어제 한 일
 
 - HealthKit 공부...... 이해하고 실습하기까지 하루를 다 씀
-- 3, 2, 1 타이머 구현
+- 카운트다운 타이머 구현
 - GWLSnapkit 구현 아이디어 생각 (2시간)
 - Combine공부
 - CustomCalendar에서 초기 선택된 cell이 deSelect안되는 현상 개선 및 PR
