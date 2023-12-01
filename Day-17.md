@@ -17,7 +17,7 @@
 
 ### 어제 한 일
 
-- [HealthKit 공부……. 이해하고 실습하기까지 하루를 다 씀](https://www.notion.so/f4c5ef82c4a143e7b568fa6fdfa4c77f?pvs=21)
+- HealthKit 공부...... 이해하고 실습하기까지 하루를 다 씀
 - 3, 2, 1 타이머 구현
 - GWLSnapkit 구현 아이디어 생각 (2시간)
 - Combine공부
@@ -32,3 +32,9 @@
 - 애플로그인 버튼 작성
 - 액세스토큰 서버에 전송
 - KeyChain 모듈 작성
+
+
+### HealthKit 테스트
+
+
+https://github.com/boostcampwm2023/iOS08-WeTri/assets/57972338/490835dd-03a2-45b7-a364-a2778b3c54d4
