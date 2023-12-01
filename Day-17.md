@@ -21,7 +21,7 @@
 - 카운트다운 타이머 구현
 - GWLSnapkit 구현 아이디어 생각 (2시간)
 - Combine공부
-- CustomCalendar에서 초기 선택된 cell이 deSelect안되는 현상 개선 및 PR
+- CustomCalendar에서 초기 선택된 cell이 deselect안되는 현상 개선 및 PR
 
 ### 오늘 할 일
 
