@@ -36,7 +36,7 @@
 - [지도에 사용자 표시하기](https://www.notion.so/geul-woll/022e3f2ff21945b58a5592320f7743ea)
 - [Custom Sync Timer 구현기](https://www.notion.so/geul-woll/CustomTimer-e4d651a9334d43689cd30eb1bab31b69)
 - [Health Kit 알아보기 🔎](https://www.notion.so/geul-woll/HealthKit-c985c5d2ac4d402fb84ed3ac848e884e)
-- [칼만 필터 구현기 🗺️] (https://www.notion.so/geul-woll/db03f031d57c4f7f8d2e7cc8f08c201d)
+- [칼만 필터 구현기 🗺️](https://www.notion.so/geul-woll/db03f031d57c4f7f8d2e7cc8f08c201d)
 
 
 ### 📝 회의록
