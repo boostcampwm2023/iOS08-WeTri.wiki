@@ -33,6 +33,11 @@
 - [Clean Architecture에 Builder 넣기를 실패하기까지..](https://www.notion.so/geul-woll/Clean-Architecture-Builder-b341486cae584c949dbe931a33847337?pvs=4)
 - [Tuist에서 swiftlint 사용을 위한 RootDirectory 설정](https://www.notion.so/geul-woll/Tuist-swiftlint-RootDirectory-6bf7d223e58e493f87e73c1f83e7fa07?pvs=4)
 - [Github Action과 tuist로 CI 구축하기](https://www.notion.so/geul-woll/Github-Action-tuist-test-6af479e56f3b4b808bbf064d3d051826?pvs=4)
+- [지도에 사용자 표시하기](https://www.notion.so/geul-woll/022e3f2ff21945b58a5592320f7743ea)
+- [Custom Sync Timer 구현기](https://www.notion.so/geul-woll/CustomTimer-e4d651a9334d43689cd30eb1bab31b69)
+- [Health Kit 알아보기 🔎](https://www.notion.so/geul-woll/HealthKit-c985c5d2ac4d402fb84ed3ac848e884e)
+- [칼만 필터 구현기 🗺️] (https://www.notion.so/geul-woll/db03f031d57c4f7f8d2e7cc8f08c201d)
+
 
 ### 📝 회의록
 
