@@ -13,7 +13,7 @@
 | :---------------------------------------------------------------------------------------------------: | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------: | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------: | :-------------: | :-------------: | :-------------: |
 | [📣 Presentation](https://drive.google.com/file/d/1HNrulNGaRt5Q3ZpP5n7JJpVgXltpa_-P/view?usp=sharing) | [💻 BackEnd](https://docs.google.com/presentation/d/1L3v7wzR0EEExKerw726OpPLIRkctrHJK/edit?usp=sharing&ouid=108957873290631741050&rtpof=true&sd=true)<br>[🍎 iOS](https://drive.google.com/file/d/1VFD1U_06plD8DqAdO_06YanJWMYHUpOA/view?usp=sharing) | [💻 BackEnd](https://docs.google.com/presentation/d/1gq352BvNvV4VDYXawaUXbfjp9n6C2FmT/edit?usp=sharing&ouid=108957873290631741050&rtpof=true&sd=true)<br>[🍎 iOS](https://drive.google.com/file/d/1tOpkMDPXYeQBUV4B4BH2SlraVxUo9drj/view?usp=sharing) | [💻 BackEnd](https://drive.google.com/file/d/1O33aYVzBE3bt6cHHxidcp7zM2HuOtsh0/view?usp=sharing)<br>[🍎 iOS](https://drive.google.com/file/d/1822h0NVfB9MAeHC4VVbEIBPFX_X0LyEi/view?usp=sharing) | [💻 BackEnd](https://drive.google.com/file/d/1o199IE-4T4NXnP11QgQkG3aizOy34GI1/view?usp=sharing)<br>[🍎 iOS](https://drive.google.com/file/d/1Zsg65BQahkUoWKTTCQa7qkrI7Aw-_lL1/view?usp=sharing) | 📣 Presentation |
 
-## 🔨 기술 공유
+## 🔨 기술 학습 및 공유
 
 ### 💻 BackEnd
 
