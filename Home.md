@@ -34,7 +34,7 @@
 - [Tuist에서 swiftlint 사용을 위한 RootDirectory 설정](https://github.com/boostcampwm2023/iOS08-WeTri/wiki/Tuist%EC%97%90%EC%84%9C-swiftlint-%EC%82%AC%EC%9A%A9%EC%9D%84-%EC%9C%84%ED%95%9C-RootDirectory-%EC%84%A4%EC%A0%95)
 - [Github Action과 tuist로 CI 구축하기](https://github.com/boostcampwm2023/iOS08-WeTri/wiki/Github-Action%EA%B3%BC-tuist%EB%A1%9C-CI-%EA%B5%AC%EC%B6%95%ED%95%98%EA%B8%B0)
 - [지도에 사용자 표시하기](https://github.com/boostcampwm2023/iOS08-WeTri/wiki/%EC%A7%80%EB%8F%84%EC%97%90-%EC%82%AC%EC%9A%A9%EC%9E%90-%ED%91%9C%EC%8B%9C%ED%95%98%EA%B8%B0)
-- [Custom Sync Timer 구현기 ⏲️](https://www.notion.so/geul-woll/CustomTimer-e4d651a9334d43689cd30eb1bab31b69)
+- [Custom Sync Timer 구현기 ⏲️](https://github.com/boostcampwm2023/iOS08-WeTri/wiki/Custom-Sync-Timer-%EA%B5%AC%ED%98%84%EA%B8%B0-%E2%8F%B2%EF%B8%8F-(%EC%9E%91%EC%84%B1%EC%A4%91..))
 - [Health Kit 알아보기 🔎](https://www.notion.so/geul-woll/HealthKit-c985c5d2ac4d402fb84ed3ac848e884e)
 - [GPS오차를 보정하기 위한 칼만 필터 구현기 🗺️](https://www.notion.so/geul-woll/db03f031d57c4f7f8d2e7cc8f08c201d)
 
