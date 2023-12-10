@@ -32,7 +32,7 @@
 - [TNCombineCocoa 구현 기행](https://github.com/boostcampwm2023/iOS08-WeTri/wiki/TNCombineCocoa-%EA%B5%AC%ED%98%84-%EA%B8%B0%ED%96%89)
 - [Clean Architecture에 Builder 넣기를 실패하기까지..](https://github.com/boostcampwm2023/iOS08-WeTri/wiki/Clean-Architecture%EC%97%90-Builder-%EB%84%A3%EA%B8%B0%EB%A5%BC-%EC%8B%A4%ED%8C%A8%ED%95%98%EA%B8%B0%EA%B9%8C%EC%A7%80..)
 - [Tuist에서 swiftlint 사용을 위한 RootDirectory 설정](https://github.com/boostcampwm2023/iOS08-WeTri/wiki/Tuist%EC%97%90%EC%84%9C-swiftlint-%EC%82%AC%EC%9A%A9%EC%9D%84-%EC%9C%84%ED%95%9C-RootDirectory-%EC%84%A4%EC%A0%95)
-- [Github Action과 tuist로 CI 구축하기](https://www.notion.so/geul-woll/Github-Action-tuist-test-6af479e56f3b4b808bbf064d3d051826?pvs=4)
+- [Github Action과 tuist로 CI 구축하기](https://github.com/boostcampwm2023/iOS08-WeTri/wiki/Github-Action%EA%B3%BC-tuist%EB%A1%9C-CI-%EA%B5%AC%EC%B6%95%ED%95%98%EA%B8%B0)
 - [지도에 사용자 표시하기](https://www.notion.so/geul-woll/022e3f2ff21945b58a5592320f7743ea)
 - [Custom Sync Timer 구현기 ⏲️](https://www.notion.so/geul-woll/CustomTimer-e4d651a9334d43689cd30eb1bab31b69)
 - [Health Kit 알아보기 🔎](https://www.notion.so/geul-woll/HealthKit-c985c5d2ac4d402fb84ed3ac848e884e)
