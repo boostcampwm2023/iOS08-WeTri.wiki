@@ -27,7 +27,7 @@
 ### 📱 iOS
 
 - [Tuist를 활용한 install external Library Static or Dynamic](https://github.com/boostcampwm2023/iOS08-WeTri/wiki/Tuist%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%9C-install-external-Library-Static-or-Dynamic)
-- [Tuist에 SceneDelegate 추가하기](https://www.notion.so/geul-woll/Tuist-SceneDelegate-0ca386d9eb8f4cfb9675c6f49c5ca8b3?pvs=4)
+- [Tuist에 SceneDelegate 추가하기](https://github.com/boostcampwm2023/iOS08-WeTri/wiki/Tuist%EC%97%90-SceneDelegate-%EC%B6%94%EA%B0%80%ED%95%98%EA%B8%B0)
 - [Tuist에서 Project를 정상 작성했는데, Source 폴더가 안보인다면?](https://www.notion.so/geul-woll/Tuist-Project-Source-7b7d6c64fd7a4e7b9bc8818671ef7c13?pvs=4)
 - [TNCombineCocoa 구현 기행](https://geul-woll.notion.site/TNCombineCocoa-4d8dd06e1690442eae57d6bcfe6ce0db?pvs=4)
 - [Clean Architecture에 Builder 넣기를 실패하기까지..](https://www.notion.so/geul-woll/Clean-Architecture-Builder-b341486cae584c949dbe931a33847337?pvs=4)
