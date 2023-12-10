@@ -21,8 +21,8 @@
 - [Nest js 개념 정리](https://github.com/boostcampwm2023/iOS08-WeTri/wiki/Nest-js-%EA%B0%9C%EB%85%90-%EC%A0%95%EB%A6%AC)
 - [우리가 TypeScript를 사용해야 하는 이유](https://github.com/boostcampwm2023/iOS08-WeTri/wiki/%EC%9A%B0%EB%A6%AC%EA%B0%80-TypeScript%EB%A5%BC-%EC%82%AC%EC%9A%A9%ED%95%98%EB%8A%94-%EC%9D%B4%EC%9C%A0)
 - [우리가 Nest를 사용해야 하는 이유](https://github.com/boostcampwm2023/iOS08-WeTri/wiki/%EC%9A%B0%EB%A6%AC%EA%B0%80-Nest%EB%A5%BC-%EC%82%AC%EC%9A%A9%ED%95%B4%EC%95%BC-%ED%95%98%EB%8A%94-%EC%9D%B4%EC%9C%A0)
-- [우리가 TypeORM을 사용해야 하는 이유](https://www.notion.so/geul-woll/TypeORM-548a5d6f2ee34055ba30c61bac6958d3?pvs=4)
-- [CI/CD란?](https://www.notion.so/geul-woll/CI-CD-16e08d7a5bd241f0b04a0476d30c7e51?pvs=4)
+- [우리가 TypeORM을 사용해야 하는 이유](https://github.com/boostcampwm2023/iOS08-WeTri/wiki/%EC%9A%B0%EB%A6%AC%EA%B0%80-TypeORM%EC%9D%84-%EC%82%AC%EC%9A%A9%ED%95%B4%EC%95%BC-%ED%95%98%EB%8A%94-%EC%9D%B4%EC%9C%A0)
+- [CI/CD란?](https://github.com/boostcampwm2023/iOS08-WeTri/wiki/CI-CD%EB%9E%80%3F)
 
 ### 📱 iOS
 
