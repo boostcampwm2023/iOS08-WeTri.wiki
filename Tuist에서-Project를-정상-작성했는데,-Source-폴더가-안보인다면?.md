@@ -1,5 +1,3 @@
-# Tuist에서 Project를 정상 작성했는데, Source 폴더가 안보인다면?
-
 ### Project.swift 에서 Source, Resource 폴더를 바르게 잡았는데 xcworkspace 에서 안보일 때
 
 - 다음과 같이 Project.swift 설정
