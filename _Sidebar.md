@@ -50,11 +50,11 @@
 
 #### Week 5️⃣
 
-- 📕 Day1
-- 📗 Day2
-- 📘 Day3
-- 📙 Day4
-- 📔 Day5
+- [📕 Day1](https://github.com/boostcampwm2023/iOS08-WeTri/wiki/Day-21)
+- [📗 Day2](https://github.com/boostcampwm2023/iOS08-WeTri/wiki/Day-22)
+- [📘 Day3](https://github.com/boostcampwm2023/iOS08-WeTri/wiki/Day-23)
+- [📙 Day4](https://github.com/boostcampwm2023/iOS08-WeTri/wiki/Day-24)
+- [📔 Day5](https://github.com/boostcampwm2023/iOS08-WeTri/wiki/Day-25)
 
 #### Week 6️⃣
 
