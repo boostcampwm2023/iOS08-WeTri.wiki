@@ -30,7 +30,7 @@
 - [Tuist에 SceneDelegate 추가하기](https://github.com/boostcampwm2023/iOS08-WeTri/wiki/Tuist%EC%97%90-SceneDelegate-%EC%B6%94%EA%B0%80%ED%95%98%EA%B8%B0)
 - [Tuist에서 Project를 정상 작성했는데, Source 폴더가 안보인다면?](https://github.com/boostcampwm2023/iOS08-WeTri/wiki/Tuist%EC%97%90%EC%84%9C-Project%EB%A5%BC-%EC%A0%95%EC%83%81-%EC%9E%91%EC%84%B1%ED%96%88%EB%8A%94%EB%8D%B0,-Source-%ED%8F%B4%EB%8D%94%EA%B0%80-%EC%95%88%EB%B3%B4%EC%9D%B8%EB%8B%A4%EB%A9%B4%3F)
 - [TNCombineCocoa 구현 기행](https://github.com/boostcampwm2023/iOS08-WeTri/wiki/TNCombineCocoa-%EA%B5%AC%ED%98%84-%EA%B8%B0%ED%96%89)
-- [Clean Architecture에 Builder 넣기를 실패하기까지..](https://www.notion.so/geul-woll/Clean-Architecture-Builder-b341486cae584c949dbe931a33847337?pvs=4)
+- [Clean Architecture에 Builder 넣기를 실패하기까지..](https://github.com/boostcampwm2023/iOS08-WeTri/wiki/Clean-Architecture%EC%97%90-Builder-%EB%84%A3%EA%B8%B0%EB%A5%BC-%EC%8B%A4%ED%8C%A8%ED%95%98%EA%B8%B0%EA%B9%8C%EC%A7%80..)
 - [Tuist에서 swiftlint 사용을 위한 RootDirectory 설정](https://www.notion.so/geul-woll/Tuist-swiftlint-RootDirectory-6bf7d223e58e493f87e73c1f83e7fa07?pvs=4)
 - [Github Action과 tuist로 CI 구축하기](https://www.notion.so/geul-woll/Github-Action-tuist-test-6af479e56f3b4b808bbf064d3d051826?pvs=4)
 - [지도에 사용자 표시하기](https://www.notion.so/geul-woll/022e3f2ff21945b58a5592320f7743ea)
