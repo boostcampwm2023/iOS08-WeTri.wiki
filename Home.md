@@ -24,7 +24,7 @@
 - [우리가 TypeORM을 사용해야 하는 이유](https://github.com/boostcampwm2023/iOS08-WeTri/wiki/%EC%9A%B0%EB%A6%AC%EA%B0%80-TypeORM%EC%9D%84-%EC%82%AC%EC%9A%A9%ED%95%B4%EC%95%BC-%ED%95%98%EB%8A%94-%EC%9D%B4%EC%9C%A0)
 - [CI/CD란?](https://github.com/boostcampwm2023/iOS08-WeTri/wiki/CI-CD%EB%9E%80%3F)
 
-#### ☁️ Wetri 클라우드 인프라 구축기
+#### ☁️ Wetri 클라우드 인프라와 CI/CD 구축
 
 ### 📱 iOS
 
