@@ -58,7 +58,7 @@
 
 #### Week 6️⃣
 
-- 📕 Day1
+- [📕 Day1](https://github.com/boostcampwm2023/iOS08-WeTri/wiki/Day-26)
 - 📗 Day2
 - 📘 Day3
 - 📙 Day4
