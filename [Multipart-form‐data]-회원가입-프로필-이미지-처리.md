@@ -199,3 +199,8 @@ private extension Data {
   }
 }
 ```
+
+---
+
+- 다음 글
+- [[[메모리 최적화] 이미지 크기 최적화 및 메모리 스파이크 해결과정](https://github.com/boostcampwm2023/iOS08-WeTri/wiki/%5B%EB%A9%94%EB%AA%A8%EB%A6%AC-%EC%B5%9C%EC%A0%81%ED%99%94%5D-%EC%9D%B4%EB%AF%B8%EC%A7%80-%ED%81%AC%EA%B8%B0-%EC%B5%9C%EC%A0%81%ED%99%94-%EB%B0%8F-%EB%A9%94%EB%AA%A8%EB%A6%AC-%EC%8A%A4%ED%8C%8C%EC%9D%B4%ED%81%AC-%ED%95%B4%EA%B2%B0%EA%B3%BC%EC%A0%95)](https://github.com/boostcampwm2023/iOS08-WeTri/wiki/%5B%EB%A9%94%EB%AA%A8%EB%A6%AC-%EC%B5%9C%EC%A0%81%ED%99%94%5D-%EC%9D%B4%EB%AF%B8%EC%A7%80-%ED%81%AC%EA%B8%B0-%EC%B5%9C%EC%A0%81%ED%99%94-%EB%B0%8F-%EB%A9%94%EB%AA%A8%EB%A6%AC-%EC%8A%A4%ED%8C%8C%EC%9D%B4%ED%81%AC-%ED%95%B4%EA%B2%B0%EA%B3%BC%EC%A0%95)
