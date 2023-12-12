@@ -53,5 +53,6 @@
 
 ### 🤔 회고록
 
+- [개인 회고](https://sapjilkingios.tistory.com/entry/%EB%B6%80%EC%8A%A4%ED%8A%B8%EC%BA%A0%ED%94%84-%EC%9B%B9%E3%83%BB%EB%AA%A8%EB%B0%94%EC%9D%BC-%EA%B7%B8%EB%A3%B9%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0)
 - [도전과 실패](https://jamievardy.tistory.com/221)
 - [팀 회고](https://www.figma.com/file/Cc61pm1Cr5I59StR71EDb0/%ED%8C%80-%ED%9A%8C%EA%B3%A0%EB%A1%9D?type=whiteboard&node-id=0%3A1&t=gG4Yc8rNwzbxD4PE-1)
