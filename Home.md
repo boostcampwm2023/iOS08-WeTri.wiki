@@ -54,7 +54,7 @@
 
 #### HealthKit, MapKit, WebSocket, 렛츠고! 좌충우돌 프로젝트 기행
 
-- [HealthKit, MapKit 그리고 WebSocket을 하나의 화면에서 조화롭게](https://github.com/boostcampwm2023/iOS08-WeTri/wiki/HealthKit,-MapKit-그리고-WebSocket을-조화롭게)
+- [HealthKit, MapKit 그리고 WebSocket을 하나의 화면에서 조화롭게](https://github.com/boostcampwm2023/iOS08-WeTri/wiki/HealthKit,-MapKit-그리고-WebSocket을-하나의-화면에서-조화롭게)
 
 #### 💾 이미지 처리와 최적화 그리고 메모리 스파이크 해결!
 
