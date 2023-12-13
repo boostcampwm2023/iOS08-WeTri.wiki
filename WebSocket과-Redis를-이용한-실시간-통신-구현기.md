@@ -176,5 +176,5 @@ Channel은 RoomID를 뜻하기 때문에 로컬에 RoomID 방에 message를 send
 ## 래퍼런스
 [Socket.IO Room](https://socket.io/docs/v3/rooms/),
 [Socket.IO Redis Adapter](https://socket.io/docs/v4/redis-adapter/),
-[Redis pub/sub](https://inpa.tistory.com/entry/REDIS-%F0%9F%93%9A-PUBSUB-%EA%B8%B0%EB%8A%A5-%EC%86%8C%EA%B0%9C-%EC%B1%84%ED%8C%85-%EA%B5%AC%EB%8F%85-%EC%95%8C%EB%A6%BC),
-[pub/sub](https://resilient-923.tistory.com/402)
+[REDIS의 PUB/SUB 기능 (채팅 / 구독 알림)](https://inpa.tistory.com/entry/REDIS-%F0%9F%93%9A-PUBSUB-%EA%B8%B0%EB%8A%A5-%EC%86%8C%EA%B0%9C-%EC%B1%84%ED%8C%85-%EA%B5%AC%EB%8F%85-%EC%95%8C%EB%A6%BC),
+[[Server] pub/sub 이란?](https://resilient-923.tistory.com/402)](https://resilient-923.tistory.com/402)
