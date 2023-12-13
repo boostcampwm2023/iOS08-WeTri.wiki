@@ -5,7 +5,7 @@
 그러면 어떤 실시간 통신 기술을 선택해야 할지가 첫 번째 의문으로 다가왔다.
 1. **SocketIO**
 
-![Untitled](https://github.com/boostcampwm2023/iOS08-WeTri/assets/89844585/52b4860d-b7b6-40fa-959e-eafae445dfff)
+![image](https://github.com/boostcampwm2023/iOS08-WeTri/assets/89844585/52b4860d-b7b6-40fa-959e-eafae445dfff)
 
 2. **Polling**
 
