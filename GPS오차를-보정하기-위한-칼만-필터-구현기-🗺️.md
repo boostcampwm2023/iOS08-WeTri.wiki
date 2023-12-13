@@ -172,11 +172,15 @@ GPS는 가우시안 분포를 따르지 않을 수 있음, 또한 linear하지 �
 
 상태방정식에 과거 위도와 현재 위도의 값이 쓰입니다. Velocity Of Latitude 그리고 Velocity Of Longitude 둘이 쓰이는데 이는 과거 위도경도와 새로 받은 위도 경도 모두를 받는 값이라 오차에 의존적일 수 밖에 없었습니다.
 
+<br/><br/>
+
 # 5. 개선점
 
 ### Extended Kalmanfilter
 
-결국 제가 만든 상태 방정식에 대한 에러를 깨달았습니다. 그리고 개선점으로 ExtendedKalman Filter와 ICN을 통합한 알고리즘을 구상중에 있습니다. 아이폰에 있는 자이로센서와 가속도 센서를 활용해 시간 및 위치값과 결부시켜, 계산하고 싶다는 생각을 했습니다. 이는 [[논문](https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001954683)](https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001954683)을 참고하여 구현하고 싶습니다.
+결국 제가 만든 상태 방정식에 대한 에러를 깨달았습니다. 그리고 개선점으로 ExtendedKalman Filter와 ICN을 통합한 알고리즘을 구상중에 있습니다. 아이폰에 있는 자이로센서와 가속도 센서를 활용해 시간 및 위치값과 결부시켜, 계산하고 싶다는 생각을 했습니다. 이는 [논문](https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001954683)을 참고하여 구현하고 싶습니다.
+
+<br/><br/>
 
 ### 레퍼런스
 
