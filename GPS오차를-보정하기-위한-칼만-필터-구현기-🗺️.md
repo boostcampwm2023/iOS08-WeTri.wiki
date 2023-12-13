@@ -12,7 +12,9 @@
 
 실제 어플리케이션을 통한 폴리라인을 그리면서 튀는 값을 발견했습니다. 만약 이를 수정하게 된다면 미래에 다른 앱으로 거리를 측정할 때 좋은 영향을 미칠 것이라 생각했습니다.
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/c31c4c67-9570-4e4c-9747-ddf9fe1f0ffc/037f5967-2310-477e-a9be-07965ae11fb0/Untitled.png)
+![image](https://github.com/boostcampwm2023/iOS08-WeTri/assets/103064352/6368b3c7-afa5-4fae-b974-92d1167ac3b3)
+
+<br/>
 
 # 2. 칼만 필터 넌 도대체 뭐야?
 
@@ -29,13 +31,20 @@
 
 보자마자 어려워 지는 정의입니다. 짧게 정리하면 다음과 같습니다. 칼만 필터는 지속적으로 입력되는 값은 오차(Noise)가 있다고 가정합니다. 어떤 오차를 칼만 필터를 통해서(수식) 값을 보정합니다. 즉 오차를 보정하는 것입니다. 내부 변수의 값을 변화 시키면서, 다음에 받는 값을 보정 하는 것 입니다.
 
+
+<br/>
 ### 칼만 필터의 가정
 
 GPS 칼만 필터를 구현함에 있어서, 일반적으로 GPS 측정값은 리니어 하며, 가우시안 분포를 따른다고 가정합니다. 
 
+
+<br/>
+
 ### 칼만필터는 어떻게 업데이트 될까?
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/c31c4c67-9570-4e4c-9747-ddf9fe1f0ffc/1db31591-8ff2-4bfb-a45c-d71657a35f31/Untitled.png)
+![image](https://github.com/boostcampwm2023/iOS08-WeTri/assets/103064352/af52b776-ed8d-4e0a-980d-d358d1a209af)
+
+<br/><br/>
 
 # 3. 실제 칼만 필터 구현해 보기
 
