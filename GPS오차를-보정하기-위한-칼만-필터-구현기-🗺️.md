@@ -12,13 +12,13 @@
 
 실제 어플리케이션을 통한 폴리라인을 그리면서 튀는 값을 발견했습니다. 만약 이를 수정하게 된다면 미래에 다른 앱으로 거리를 측정할 때 좋은 영향을 미칠 것이라 생각했습니다.
 
-![Untitled](https://github.com/boostcampwm2023/iOS08-WeTri/assets/56383948/520f6808-012a-4147-9cb5-8a46b15612a4)
+![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/c31c4c67-9570-4e4c-9747-ddf9fe1f0ffc/037f5967-2310-477e-a9be-07965ae11fb0/Untitled.png)
 
 # 2. 칼만 필터 넌 도대체 뭐야?
 
 ### 칼만 필터란?
 
-> **칼만 필터**(Kalman filter)는 [잡음](https://ko.wikipedia.org/wiki/%EC%9E%A1%EC%9D%8C)이 포함되어 있는 측정치를 바탕으로 [선형 역학계](https://ko.wikipedia.org/wiki/%EC%84%A0%ED%98%95_%EC%97%AD%ED%95%99%EA%B3%84)의 상태를 추정하는 [재귀 필터](https://ko.wikipedia.org/w/index.php?title=%EC%9E%AC%EA%B7%80_%ED%95%84%ED%84%B0&action=edit&redlink=1)로, [루돌프 칼만](https://ko.wikipedia.org/w/index.php?title=%EB%A3%A8%EB%8F%8C%ED%94%84_%EC%B9%BC%EB%A7%8C&action=edit&redlink=1)이 개발하였다. 칼만 필터는 [컴퓨터 비전](https://ko.wikipedia.org/wiki/%EC%BB%B4%ED%93%A8%ED%84%B0_%EB%B9%84%EC%A0%84), [로봇 공학](https://ko.wikipedia.org/wiki/%EB%A1%9C%EB%B4%87_%EA%B3%B5%ED%95%99), [레이다](https://ko.wikipedia.org/wiki/%EB%A0%88%EC%9D%B4%EB%8B%A4) 등의 여러 분야에 사용된다. 칼만 필터는 과거에 수행한 측정값을 바탕으로 현재의 상태 변수의 결합분포를 추정한다.
+> **칼만 필터**(Kalman filter)는 [[잡음](https://ko.wikipedia.org/wiki/%EC%9E%A1%EC%9D%8C)](https://ko.wikipedia.org/wiki/%EC%9E%A1%EC%9D%8C)이 포함되어 있는 측정치를 바탕으로 [[선형 역학계](https://ko.wikipedia.org/wiki/%EC%84%A0%ED%98%95_%EC%97%AD%ED%95%99%EA%B3%84)](https://ko.wikipedia.org/wiki/%EC%84%A0%ED%98%95_%EC%97%AD%ED%95%99%EA%B3%84)의 상태를 추정하는 [[재귀 필터](https://ko.wikipedia.org/w/index.php?title=%EC%9E%AC%EA%B7%80_%ED%95%84%ED%84%B0&action=edit&redlink=1)](https://ko.wikipedia.org/w/index.php?title=%EC%9E%AC%EA%B7%80_%ED%95%84%ED%84%B0&action=edit&redlink=1)로, [[루돌프 칼만](https://ko.wikipedia.org/w/index.php?title=%EB%A3%A8%EB%8F%8C%ED%94%84_%EC%B9%BC%EB%A7%8C&action=edit&redlink=1)](https://ko.wikipedia.org/w/index.php?title=%EB%A3%A8%EB%8F%8C%ED%94%84_%EC%B9%BC%EB%A7%8C&action=edit&redlink=1)이 개발하였다. 칼만 필터는 [[컴퓨터 비전](https://ko.wikipedia.org/wiki/%EC%BB%B4%ED%93%A8%ED%84%B0_%EB%B9%84%EC%A0%84)](https://ko.wikipedia.org/wiki/%EC%BB%B4%ED%93%A8%ED%84%B0_%EB%B9%84%EC%A0%84), [[로봇 공학](https://ko.wikipedia.org/wiki/%EB%A1%9C%EB%B4%87_%EA%B3%B5%ED%95%99)](https://ko.wikipedia.org/wiki/%EB%A1%9C%EB%B4%87_%EA%B3%B5%ED%95%99), [[레이다](https://ko.wikipedia.org/wiki/%EB%A0%88%EC%9D%B4%EB%8B%A4)](https://ko.wikipedia.org/wiki/%EB%A0%88%EC%9D%B4%EB%8B%A4) 등의 여러 분야에 사용된다. 칼만 필터는 과거에 수행한 측정값을 바탕으로 현재의 상태 변수의 결합분포를 추정한다.
 알고리즘은 예측과 업데이트의 두 단계로 이루어진다. 예측 단계에서는 현재 상태 변수의 값과 정확도를 예측한다. 현재 상태 변수의 값이 실제로 측정된 이후, 업데이트 단계에서는 이전에 추정한 상태 변수를 기반으로 예측한 측정치와 실제 측정치의 차이를 반영해 현재의 상태 변수를 업데이트한다.
 > 
 > 
@@ -35,7 +35,7 @@ GPS 칼만 필터를 구현함에 있어서, 일반적으로 GPS 측정값은 �
 
 ### 칼만필터는 어떻게 업데이트 될까?
 
-![Untitled 1](https://github.com/boostcampwm2023/iOS08-WeTri/assets/56383948/3af6ac60-0f01-43fe-9a55-dea8d0bb147a)
+![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/c31c4c67-9570-4e4c-9747-ddf9fe1f0ffc/1db31591-8ff2-4bfb-a45c-d71657a35f31/Untitled.png)
 
 # 3. 실제 칼만 필터 구현해 보기
 
@@ -52,9 +52,9 @@ GPS 칼만 필터를 구현함에 있어서, 일반적으로 GPS 측정값은 �
 
 $$
 \begin{pmatrix}
- 1& cos(위도HeadingValue) * 위도속도 & 0 & 0 \\
+ 1& 위도속도 * ⍙t & 0 & 0 \\
   0 & 0 & 0 & 0    \\
-  0 & 0 & 1 & sin(경도HeadingValue) & 경도속도\\
+  0 & 0 & 1 & & 경도속도 * ⍙t\\
    0 & 0 & 0& 0 \\
 \end {pmatrix}
 $$
@@ -72,9 +72,9 @@ $$
 
 $$
 \begin{pmatrix}
-  위도 + cos(위도HeadingValue) * 위도속도 \\
+  위도 + 위도속도 * ⍙t \\
   0    \\
-  경도 + sin(경도HeadingValue) * 경도속도\\
+  경도 + 경도속도 * ⍙t\\
    0 \\
 \end {pmatrix}
 $$
@@ -92,7 +92,7 @@ $$
 
 ### R값 센서의 노이즈 값(애플에서 제공)
 
-센서에 관한 에러입니다. 에플의 새 아이폰은 약 나뭇잎이 우거진 곳에서 최대 11m GPS의 오차를 낸다는 [Paper를 참고했습니다](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6638960/). 이를 통해서 아이폰 센서의 오차를 간이로 설정해 보았습니다. 최대 $10\sqrt2$ 오차를 낼 수 있다고 가정했습니다.
+센서에 관한 에러입니다. 에플의 새 아이폰은 약 나뭇잎이 우거진 곳에서 최대 11m GPS의 오차를 낸다는 [[Paper를 참고했습니다](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6638960/)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6638960/). 이를 통해서 아이폰 센서의 오차를 간이로 설정해 보았습니다. 최대 $10\sqrt2$ 오차를 낼 수 있다고 가정했습니다.
 
 - 위도 기준
     - 1도 일 때 몇 km ? = 지구 반지름 6371km (1도) (pi/180) = 111.19km
@@ -108,6 +108,7 @@ $$
 \begin{pmatrix}
 0.000899 & 0  \\
 0  & 0.000117  \\
+
 \end {pmatrix}
 $$
 
@@ -121,31 +122,48 @@ $$
 0 & 0 & 0& 0 \\
 0 & 0 & 0.000059 & 0 \\
 0 & 0 &0& 0  \\
+
 \end {pmatrix}
 $$
 
-# 3. 테스트(작성 예정)
+# 3. 테스트
 
-# 4. 개선점
+아래는 heading을 45로 하고 최대 오차가 날 수 있게 세팅을 했습니다. 빨간색 점은실제 데이터고 초록색 점은 오타가 있는 데이터 입니다. 마지막으로 파란색 점은 실제 보정한 값 입니다. 3차원 평면에서 볼 수 있듯이 실제 보정한 값이, 빨간색 점 보다 가깝게 위치한 모습입니다.  데이터상으로 약 **10퍼센트정도** 오차를 잡아주는 모습을 보았습니다. 
 
-### 가정에서의 모순점
+![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/c31c4c67-9570-4e4c-9747-ddf9fe1f0ffc/7ddc987a-fa61-4973-99b2-407714336a13/Untitled.png)
+
+# 4. 결과
+
+칼만필터를 구현했지만 몇가지 잘못된 가정이 있었습니다.
+
+### 1. 가정에서의 모순점
 
 GPS는 가우시안 분포를 따르지 않을 수 있음, 또한 linear하지 않을 수 있다. 사실 몇몇 논문에서 GPS에서 칼만 필터를 활용한것을 보고 따라했지만, 근본적으로 아닐 수 있다는 것을 깨달았음.
 
-### Heading
+### 2. Heading
 
-헤딩값을 휴대폰이 바라보는 방향이 앞으로 상정했지만 사실 아닐 수도 있음. Refactor기간 때 위도 경도를 활용하여 Heading을 계산할 수 있도록 처리할 예정
+헤딩값을 휴대폰이 바라보는 방향이 앞으로 상정했지만 사실 아닐 수도 있습니다. Heading값을 백퍼센트 신뢰했지만 휴대폰을 파지하거나, 다른 방향으로 놓을 경우에는 Heading에 관한 오차를 수정해서 반영해야 합니다.
 
-### 테스트
+### 3. 불완전한 상태방정식
 
-일단 눈으로 하는 테스트는 성공적이었음. 하지만 정량적으로 테스트를 어떻게 진행해야 잘했다고 할 수 있을지 모르겠음. 실제로 3차원 그래프를 그려야 하는데 어떻게 할지 전전 긍긍
+상태방정식에 과거 위도와 현재 위도의 값이 쓰입니다. Velocity Of Latitude 그리고 Velocity Of Longitude 둘이 쓰이는데 이는 과거 위도경도와 새로 받은 위도 경도 모두를 받는 값이라 오차에 의존적일 수 밖에 없었습니다.
+
+# 5. 개선점
+
+### Extended Kalmanfilter
+
+결국 제가 만든 상태 방정식에 대한 에러를 깨달았습니다. 그리고 개선점으로 ExtendedKalman Filter와 ICN을 통합한 알고리즘을 구상중에 있습니다. 아이폰에 있는 자이로센서와 가속도 센서를 활용해 시간 및 위치값과 결부시켜, 계산하고 싶다는 생각을 했습니다. 이는 [[논문](https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001954683)](https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001954683)을 참고하여 구현하고 싶습니다.
 
 ### 레퍼런스
 
-[[칼만필터] 칼만필터의 개념과 동작 원리[1/2]](https://pajamacoder.tistory.com/8)
+[[[칼만필터] 칼만필터의 개념과 동작 원리[1/2]](https://pajamacoder.tistory.com/8)](https://pajamacoder.tistory.com/8)
 
-[칼만필터](https://velog.io/@pke0730/칼만필터)
+[[칼만필터](https://velog.io/@pke0730/%EC%B9%BC%EB%A7%8C%ED%95%84%ED%84%B0)](https://velog.io/@pke0730/칼만필터)
 
-[Part 3) 칼만 필터 응용 - Ch10. 영상 속의 물체 추적하기](https://velog.io/@bbirong/Part-3-칼만-필터-응용-Ch10.-영상-속의-물체-추적하기)
+[[Part 3) 칼만 필터 응용 - Ch10. 영상 속의 물체 추적하기](https://velog.io/@bbirong/Part-3-%EC%B9%BC%EB%A7%8C-%ED%95%84%ED%84%B0-%EC%9D%91%EC%9A%A9-Ch10.-%EC%98%81%EC%83%81-%EC%86%8D%EC%9D%98-%EB%AC%BC%EC%B2%B4-%EC%B6%94%EC%A0%81%ED%95%98%EA%B8%B0)](https://velog.io/@bbirong/Part-3-칼만-필터-응용-Ch10.-영상-속의-물체-추적하기)
 
-[칼만 필터(Kalman Filter)란?](https://ds1222.tistory.com/entry/칼만-필터Kalman-Filter란)
+[[칼만 필터(Kalman Filter)란?](https://ds1222.tistory.com/entry/%EC%B9%BC%EB%A7%8C-%ED%95%84%ED%84%B0Kalman-Filter%EB%9E%80)](https://ds1222.tistory.com/entry/칼만-필터Kalman-Filter란)
+
+[[simd_double4x4 | Apple Developer Documentation](https://developer.apple.com/documentation/accelerate/simd_double4x4)](https://developer.apple.com/documentation/accelerate/simd_double4x4)
+
+[[GitHub - Hypercubesoft/HCKalmanFilter: HCKalmanFilter is Swift implementation of Kalman filter algorithm intended to solve problem with GPS tracking](https://github.com/Hypercubesoft/HCKalmanFilter)](https://github.com/Hypercubesoft/HCKalmanFilter)
