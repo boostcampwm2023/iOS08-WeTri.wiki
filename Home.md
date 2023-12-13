@@ -52,7 +52,7 @@
 - [Health Kit 알아보기 🔎](https://github.com/boostcampwm2023/iOS08-WeTri/wiki/Health-Kit-%EC%95%8C%EC%95%84%EB%B3%B4%EA%B8%B0-%F0%9F%94%8E)
 - [GPS오차를 보정하기 위한 칼만 필터 구현기 🗺️](https://github.com/boostcampwm2023/iOS08-WeTri/wiki/GPS%EC%98%A4%EC%B0%A8%EB%A5%BC-%EB%B3%B4%EC%A0%95%ED%95%98%EA%B8%B0-%EC%9C%84%ED%95%9C-%EC%B9%BC%EB%A7%8C-%ED%95%84%ED%84%B0-%EA%B5%AC%ED%98%84%EA%B8%B0-%F0%9F%97%BA%EF%B8%8F)
 
-#### HealthKit, MapKit, WebSocket, 렛츠고! 좌충우돌 프로젝트 기행
+#### 🗺️ HealthKit, MapKit, WebSocket, 렛츠고! 좌충우돌 프로젝트 기행
 
 - [HealthKit, MapKit 그리고 WebSocket을 하나의 화면에서 조화롭게](https://github.com/boostcampwm2023/iOS08-WeTri/wiki/HealthKit,-MapKit-그리고-WebSocket을-하나의-화면에서-조화롭게)
 
