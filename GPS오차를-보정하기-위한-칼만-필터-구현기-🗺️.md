@@ -18,7 +18,7 @@
 
 ### 칼만 필터란?
 
-> **칼만 필터**(Kalman filter)는 [[잡음](https://ko.wikipedia.org/wiki/%EC%9E%A1%EC%9D%8C)](https://ko.wikipedia.org/wiki/%EC%9E%A1%EC%9D%8C)이 포함되어 있는 측정치를 바탕으로 [[선형 역학계](https://ko.wikipedia.org/wiki/%EC%84%A0%ED%98%95_%EC%97%AD%ED%95%99%EA%B3%84)](https://ko.wikipedia.org/wiki/%EC%84%A0%ED%98%95_%EC%97%AD%ED%95%99%EA%B3%84)의 상태를 추정하는 [[재귀 필터](https://ko.wikipedia.org/w/index.php?title=%EC%9E%AC%EA%B7%80_%ED%95%84%ED%84%B0&action=edit&redlink=1)](https://ko.wikipedia.org/w/index.php?title=%EC%9E%AC%EA%B7%80_%ED%95%84%ED%84%B0&action=edit&redlink=1)로, [[루돌프 칼만](https://ko.wikipedia.org/w/index.php?title=%EB%A3%A8%EB%8F%8C%ED%94%84_%EC%B9%BC%EB%A7%8C&action=edit&redlink=1)](https://ko.wikipedia.org/w/index.php?title=%EB%A3%A8%EB%8F%8C%ED%94%84_%EC%B9%BC%EB%A7%8C&action=edit&redlink=1)이 개발하였다. 칼만 필터는 [[컴퓨터 비전](https://ko.wikipedia.org/wiki/%EC%BB%B4%ED%93%A8%ED%84%B0_%EB%B9%84%EC%A0%84)](https://ko.wikipedia.org/wiki/%EC%BB%B4%ED%93%A8%ED%84%B0_%EB%B9%84%EC%A0%84), [[로봇 공학](https://ko.wikipedia.org/wiki/%EB%A1%9C%EB%B4%87_%EA%B3%B5%ED%95%99)](https://ko.wikipedia.org/wiki/%EB%A1%9C%EB%B4%87_%EA%B3%B5%ED%95%99), [[레이다](https://ko.wikipedia.org/wiki/%EB%A0%88%EC%9D%B4%EB%8B%A4)](https://ko.wikipedia.org/wiki/%EB%A0%88%EC%9D%B4%EB%8B%A4) 등의 여러 분야에 사용된다. 칼만 필터는 과거에 수행한 측정값을 바탕으로 현재의 상태 변수의 결합분포를 추정한다.
+> **칼만 필터**(Kalman filter)는 잡음이 포함되어 있는 측정치를 바탕으로 선형 역학계의 상태를 추정하는 재귀 필터로, 루돌프 칼만이 개발하였다. 칼만 필터는 컴퓨터 비전, 로봇 공학, 레이다 등의 여러 분야에 사용된다. 칼만 필터는 과거에 수행한 측정값을 바탕으로 현재의 상태 변수의 결합분포를 추정한다.
 알고리즘은 예측과 업데이트의 두 단계로 이루어진다. 예측 단계에서는 현재 상태 변수의 값과 정확도를 예측한다. 현재 상태 변수의 값이 실제로 측정된 이후, 업데이트 단계에서는 이전에 추정한 상태 변수를 기반으로 예측한 측정치와 실제 측정치의 차이를 반영해 현재의 상태 변수를 업데이트한다.
 > 
 > 
