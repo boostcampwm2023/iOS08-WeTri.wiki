@@ -61,7 +61,8 @@
 - [[Multipart/form-data] 회원가입 프로필 이미지 처리](https://github.com/boostcampwm2023/iOS08-WeTri/wiki/%5BMultipart-form%E2%80%90data%5D-%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85-%ED%94%84%EB%A1%9C%ED%95%84-%EC%9D%B4%EB%AF%B8%EC%A7%80-%EC%B2%98%EB%A6%AC)
 - [[메모리 최적화] 이미지 크기 최적화 및 메모리 스파이크 해결과정](https://github.com/boostcampwm2023/iOS08-WeTri/wiki/%5B%EB%A9%94%EB%AA%A8%EB%A6%AC-%EC%B5%9C%EC%A0%81%ED%99%94%5D-%EC%9D%B4%EB%AF%B8%EC%A7%80-%ED%81%AC%EA%B8%B0-%EC%B5%9C%EC%A0%81%ED%99%94-%EB%B0%8F-%EB%A9%94%EB%AA%A8%EB%A6%AC-%EC%8A%A4%ED%8C%8C%EC%9D%B4%ED%81%AC-%ED%95%B4%EA%B2%B0%EA%B3%BC%EC%A0%95)
 
-#### [GPS오차를 보정하기 위한 칼만 필터 구현기 🗺️](https://github.com/boostcampwm2023/iOS08-WeTri/wiki/GPS%EC%98%A4%EC%B0%A8%EB%A5%BC-%EB%B3%B4%EC%A0%95%ED%95%98%EA%B8%B0-%EC%9C%84%ED%95%9C-%EC%B9%BC%EB%A7%8C-%ED%95%84%ED%84%B0-%EA%B5%AC%ED%98%84%EA%B8%B0-%F0%9F%97%BA%EF%B8%8F)
+#### Details in the Devil, 더 정확한 위치 정보를 향한 여정
+- [GPS오차를 보정하기 위한 칼만 필터 구현기 🗺️](https://github.com/boostcampwm2023/iOS08-WeTri/wiki/GPS%EC%98%A4%EC%B0%A8%EB%A5%BC-%EB%B3%B4%EC%A0%95%ED%95%98%EA%B8%B0-%EC%9C%84%ED%95%9C-%EC%B9%BC%EB%A7%8C-%ED%95%84%ED%84%B0-%EA%B5%AC%ED%98%84%EA%B8%B0-%F0%9F%97%BA%EF%B8%8F)
 
 <br/><br/>
 
