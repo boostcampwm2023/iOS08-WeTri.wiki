@@ -12,7 +12,7 @@
 
 실제 어플리케이션을 통한 폴리라인을 그리면서 튀는 값을 발견했습니다. 만약 이를 수정하게 된다면 미래에 다른 앱으로 거리를 측정할 때 좋은 영향을 미칠 것이라 생각했습니다.
 
-![image](https://github.com/boostcampwm2023/iOS08-WeTri/assets/103064352/6368b3c7-afa5-4fae-b974-92d1167ac3b3)
+   ![image](https://github.com/boostcampwm2023/iOS08-WeTri/assets/103064352/6368b3c7-afa5-4fae-b974-92d1167ac3b3)
 
 <br/>
 
