@@ -174,7 +174,7 @@ Channel은 RoomID를 뜻하기 때문에 로컬에 RoomID 방에 message를 send
 이 부분을 구현하지 못해서 아쉽다. 나중에 시간이 된다면 구현해 볼 생각이다.
   
 ## 래퍼런스
-https://socket.io/docs/v3/rooms/,
-https://socket.io/docs/v4/redis-adapter/,
-https://inpa.tistory.com/entry/REDIS-%F0%9F%93%9A-PUBSUB-%EA%B8%B0%EB%8A%A5-%EC%86%8C%EA%B0%9C-%EC%B1%84%ED%8C%85-%EA%B5%AC%EB%8F%85-%EC%95%8C%EB%A6%BC,
-https://resilient-923.tistory.com/402
+[Socket.IO Room](https://socket.io/docs/v3/rooms/),
+[Socket.IO Redis Adapter](https://socket.io/docs/v4/redis-adapter/),
+[Redis pub/sub](https://inpa.tistory.com/entry/REDIS-%F0%9F%93%9A-PUBSUB-%EA%B8%B0%EB%8A%A5-%EC%86%8C%EA%B0%9C-%EC%B1%84%ED%8C%85-%EA%B5%AC%EB%8F%85-%EC%95%8C%EB%A6%BC),
+[pub/sub](https://resilient-923.tistory.com/402)
