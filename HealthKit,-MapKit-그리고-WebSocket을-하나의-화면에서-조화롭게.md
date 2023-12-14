@@ -1,1 +1,1 @@
-.
+https://geul-woll.notion.site/HealthKit-MapKit-WebSocket-993e2608a4a44a03b573de9e2b4f4f89
