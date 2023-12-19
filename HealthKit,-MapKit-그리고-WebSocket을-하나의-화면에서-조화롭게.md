@@ -6,7 +6,8 @@
 
 ## 세 가지의 기술이 전부 들어간 화면이 있다?
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/c31c4c67-9570-4e4c-9747-ddf9fe1f0ffc/279a6af7-75ea-4a4f-b307-02ce836b85be/Untitled.png)
+
+![](https://file.notion.so/f/f/c31c4c67-9570-4e4c-9747-ddf9fe1f0ffc/279a6af7-75ea-4a4f-b307-02ce836b85be/Untitled.png?id=27f0fc7e-f6a2-4bfa-a32a-db2bc79d8cb2&table=block&spaceId=c31c4c67-9570-4e4c-9747-ddf9fe1f0ffc&expirationTimestamp=1703080800000&signature=pz4y5zhevhZb_SKn0JhS2sUR_p_OJcnlX7msZanp7kw&downloadName=Untitled.png)
 
 제가 맡은 화면은 위 사진이에요. 세션화면이라고 할게요. 
 
