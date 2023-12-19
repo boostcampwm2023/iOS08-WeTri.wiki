@@ -109,13 +109,13 @@ healthStore.execute(query)
 
 시작 시간으로부터 데이터를 받아오도록 구성한다면, 시간이 지나 사용자가 계속 운동을 진행하게 될 때 중복된 데이터를 받아올 수 있게 돼요.
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/c31c4c67-9570-4e4c-9747-ddf9fe1f0ffc/5b5d9a5a-f56d-4ea5-a318-e964bbf324f6/Untitled.png)
+![](https://file.notion.so/f/f/c31c4c67-9570-4e4c-9747-ddf9fe1f0ffc/5b5d9a5a-f56d-4ea5-a318-e964bbf324f6/Untitled.png?id=d327ca8e-d080-4e57-8a09-3a90aab0d973&table=block&spaceId=c31c4c67-9570-4e4c-9747-ddf9fe1f0ffc&expirationTimestamp=1703080800000&signature=wmACB0_izDLuhrJd5BKKG3w0A19IuuRUxHvW5q3zQV4&downloadName=Untitled.png)
 
 다행히 애플에서는 이것까지 고려했는지 특정 시간부터 지속적으로 데이터를 가져와야할 때 사용하는 Query를 제공해주고 있어요. 바로 `**HKAnchoredObjectQuery**`입니다.
 
 `**HKAnchoredObjectQuery**`는 다른 Query문과 다르게 **anchor라는 파라미터를 추가로 받습니다**. 이 anchor를 이용해서 특정 위치로부터 데이터를 받을 수 있으며, 요청을 보낼 때 새로운 anchor값을 completion handler를 통해 받게 돼요. 이 값을 잘 저장하고 있다가 다시 요청을 보내면 중복된 데이터를 받지 않고 새로운 데이터만 처리할 수 있어요. 아래처럼요!
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/c31c4c67-9570-4e4c-9747-ddf9fe1f0ffc/2a31f27f-9764-4da9-b80d-99a023e79944/Untitled.png)
+![](https://file.notion.so/f/f/c31c4c67-9570-4e4c-9747-ddf9fe1f0ffc/2a31f27f-9764-4da9-b80d-99a023e79944/Untitled.png?id=720f0c81-7bfd-481b-98f2-62012e152c02&table=block&spaceId=c31c4c67-9570-4e4c-9747-ddf9fe1f0ffc&expirationTimestamp=1703080800000&signature=MmnNDQkEuA5s4UEZhBuG98gUmaRIWH6s18StrjvzqYQ&downloadName=Untitled.png)
 
 ```mermaid
 sequenceDiagram
@@ -156,7 +156,7 @@ healthStore.execute(query)
 
 그래서 아래와 같은 구조를 생각해보았어요.
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/c31c4c67-9570-4e4c-9747-ddf9fe1f0ffc/198323be-b140-4daa-b74b-d4d9abe39b2f/Untitled.png)
+![](https://file.notion.so/f/f/c31c4c67-9570-4e4c-9747-ddf9fe1f0ffc/198323be-b140-4daa-b74b-d4d9abe39b2f/Untitled.png?id=831821bc-c788-489f-9aaa-0d6e2d0c35fd&table=block&spaceId=c31c4c67-9570-4e4c-9747-ddf9fe1f0ffc&expirationTimestamp=1703080800000&signature=qxTcIsg2WBydziCd4FEs5wTns1Li5qQkXqdsmb81Xyk&downloadName=Untitled.png)
 
 이렇게 HealthKit을 사용해서 데이터를 가져와 ViewController에 전달하기까지 하나의 흐름을 만들 수 있었어요.
 
@@ -166,17 +166,17 @@ HealthKit으로 데이터를 받아왔으니, 이제 서버로부터 데이터�
 
 하지만, 웹소켓으로 통신을 하게 전에 서버로부터 accessToken을 전달하므로, 서버가 사용자를 특정할 수 있으나, 클라이언트 쪽에서는 내가 어떤 사용자인지를 알 수 없어요. 앱에서는 단순히 AccessToken만을 갖고 있기 때문이에요.
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/c31c4c67-9570-4e4c-9747-ddf9fe1f0ffc/74d76728-2ecc-43f5-8ccc-fa4d0466d5b7/Untitled.png)
+![](https://file.notion.so/f/f/c31c4c67-9570-4e4c-9747-ddf9fe1f0ffc/74d76728-2ecc-43f5-8ccc-fa4d0466d5b7/Untitled.png?id=192a6d96-2a43-4e80-b33f-53af06491525&table=block&spaceId=c31c4c67-9570-4e4c-9747-ddf9fe1f0ffc&expirationTimestamp=1703080800000&signature=6eVBVJtoG2p4SV4QP3jR_F1_Gd0WJuBtm5P-6TmvfHA&downloadName=Untitled.png)
 
 처음에는 AccessToken으로 모든 것이 해결될 것이라고 생각했으나, 제 빈약한 WebSocket 지식으로 발생한 문제였어요. Swift에서는 WebSocket을 사용할 때 `wss://baseURL.com/`과 같이 wss를 붙여서 바로 웹소켓 연결을 시도하지만, 실제 내부적으로는 https로 요청을 보내고, web socket으로 업그레이드 하는 과정을 전부 담고있었어요. 그리고 무엇보다 Web Socket은 TCP 위에서 동작하기 때문에 서버에게 값을 전달할 때마다 HTTPHeader에 token을 동봉해서 보내는 행동은 하지 못했어요.
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/c31c4c67-9570-4e4c-9747-ddf9fe1f0ffc/ba32e009-6c16-46b2-8c62-c708e680b900/Untitled.png)
+![](https://file.notion.so/f/f/c31c4c67-9570-4e4c-9747-ddf9fe1f0ffc/ba32e009-6c16-46b2-8c62-c708e680b900/Untitled.png?id=d28bd99b-3585-4237-8ae9-1a48a7de38d3&table=block&spaceId=c31c4c67-9570-4e4c-9747-ddf9fe1f0ffc&expirationTimestamp=1703080800000&signature=xgWNbFDBysJISbqrrtJ9oFV1O-EWf866WdGEyPTqewQ&downloadName=Untitled.png)
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/c31c4c67-9570-4e4c-9747-ddf9fe1f0ffc/704bac66-1532-4df2-9773-4ec2c1f8d719/Untitled.png)
+![](https://file.notion.so/f/f/c31c4c67-9570-4e4c-9747-ddf9fe1f0ffc/704bac66-1532-4df2-9773-4ec2c1f8d719/Untitled.png?id=2e9aa289-1750-4a49-956e-324da71f93c6&table=block&spaceId=c31c4c67-9570-4e4c-9747-ddf9fe1f0ffc&expirationTimestamp=1703080800000&signature=M7F36mnueD_J7xJIEKD8ft1iWv1nvwoS_xnbg1S_y8U&downloadName=Untitled.png)
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/c31c4c67-9570-4e4c-9747-ddf9fe1f0ffc/d8435ca9-cd60-4587-9034-1ade179ef785/Untitled.png)
+![](https://file.notion.so/f/f/c31c4c67-9570-4e4c-9747-ddf9fe1f0ffc/d8435ca9-cd60-4587-9034-1ade179ef785/Untitled.png?id=35f07dcc-e93b-4371-aa12-9396a6760723&table=block&spaceId=c31c4c67-9570-4e4c-9747-ddf9fe1f0ffc&expirationTimestamp=1703080800000&signature=tP1OOJ_r058fG289vf7Z-9pwcFtiJghwFFjcIdQIEGo&downloadName=Untitled.png)
 
-![URLSession을 사용하면서 WireShark로 패킷을 확인해보았습니다.](https://prod-files-secure.s3.us-west-2.amazonaws.com/c31c4c67-9570-4e4c-9747-ddf9fe1f0ffc/f37b2b83-60b8-46cf-8233-fd119de86a7f/Untitled.png)
+![](https://file.notion.so/f/f/c31c4c67-9570-4e4c-9747-ddf9fe1f0ffc/f37b2b83-60b8-46cf-8233-fd119de86a7f/Untitled.png?id=18770d54-92b2-4b80-93d7-76646fb7b869&table=block&spaceId=c31c4c67-9570-4e4c-9747-ddf9fe1f0ffc&expirationTimestamp=1703080800000&signature=8vImI92pbjjQEIpxUvDC1HLep05fU0KPUQLvxLqo1zI&downloadName=Untitled.png)
 
 URLSession을 사용하면서 WireShark로 패킷을 확인해보았습니다.
 
@@ -186,7 +186,9 @@ URLSession을 사용하면서 WireShark로 패킷을 확인해보았습니다.
 
 ### 언제 소켓을 연결짓고, 어떻게 자기 자신을 특정시킬 수 있을까?
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/c31c4c67-9570-4e4c-9747-ddf9fe1f0ffc/7eda6369-5f51-41f8-9ea0-20379b7490b7/Untitled.png)
+
+![](https://file.notion.so/f/f/c31c4c67-9570-4e4c-9747-ddf9fe1f0ffc/7eda6369-5f51-41f8-9ea0-20379b7490b7/Untitled.png?id=3954fd17-c4da-45fe-acc7-8387958e0c86&table=block&spaceId=c31c4c67-9570-4e4c-9747-ddf9fe1f0ffc&expirationTimestamp=1703080800000&signature=vt9jcSScvPLFpEqXfQ89aPwkQSEt6XBoKUw7YgFHi5U&downloadName=Untitled.png)
+
 
 처음에는 운동세션에 진입하기 전에 소켓을 연결지어 사용자의 특정 정보를 공유하도록 하려고 했어요.
 
@@ -200,13 +202,13 @@ URLSession을 사용하면서 WireShark로 패킷을 확인해보았습니다.
 
 물론 연결된 소켓 상에서 사용자들의 정보를 공유할 수도 있으나, Socket을 사용하는 의미는 실시간으로 사용자의 데이터를 송수신하는 데에 초점이 맞춰진 프로토콜이다보니 그 규약을 따르고 싶었어요.
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/c31c4c67-9570-4e4c-9747-ddf9fe1f0ffc/7f27fc5b-2510-4f99-83ef-2a4f97a2beb1/Untitled.png)
+![](https://file.notion.so/f/f/c31c4c67-9570-4e4c-9747-ddf9fe1f0ffc/7f27fc5b-2510-4f99-83ef-2a4f97a2beb1/Untitled.png?id=7ea76fbe-2450-4085-9a18-049666cfeabc&table=block&spaceId=c31c4c67-9570-4e4c-9747-ddf9fe1f0ffc&expirationTimestamp=1703080800000&signature=bY9GuXBMMpOvvXhICp9-2-VQiZ7nE4eKoaSc1c8Q9Co&downloadName=Untitled.png)
 
 이렇게 한 화면에서 모든것을 이루어지게 해야했던 것을 제한함으로써, 저희 아키텍처의 구조를 지킬 수 있게 되었습니다.
 
 그래서 사전에 설정된 아래와 같이 구조를 만들 수 있었어요.
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/c31c4c67-9570-4e4c-9747-ddf9fe1f0ffc/4059060c-5a89-4886-93af-3a9644e57ee7/Untitled.png)
+![](https://file.notion.so/f/f/c31c4c67-9570-4e4c-9747-ddf9fe1f0ffc/4059060c-5a89-4886-93af-3a9644e57ee7/Untitled.png?id=cfa32ab0-c854-4e0e-92a2-1ed49baec55d&table=block&spaceId=c31c4c67-9570-4e4c-9747-ddf9fe1f0ffc&expirationTimestamp=1703080800000&signature=qAUugOy5JUmay2gohvgGnOB6fVBffMW0G2Tivf93SKQ&downloadName=Untitled.png)
 
 ### 소켓 송수신할 구조는 어떻게 하는 게 좋을까
 
@@ -231,7 +233,9 @@ URLSession을 사용하면서 WireShark로 패킷을 확인해보았습니다.
 
 그러면 서버와 사용자간 WebSocketTask로 보낼 때 아래처럼 보내지게 될 거에요.
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/c31c4c67-9570-4e4c-9747-ddf9fe1f0ffc/cbb0f81c-93cc-4408-a4f2-a46dc51cbe76/Untitled.png)
+
+![](https://file.notion.so/f/f/c31c4c67-9570-4e4c-9747-ddf9fe1f0ffc/cbb0f81c-93cc-4408-a4f2-a46dc51cbe76/Untitled.png?id=bdd30462-b9fb-4e35-acce-3de9e8542724&table=block&spaceId=c31c4c67-9570-4e4c-9747-ddf9fe1f0ffc&expirationTimestamp=1703080800000&signature=qbhLIBLIp9eCtuAfVLw5AOy05bJR7_l6z_ZjEOkB8ZQ&downloadName=Untitled.png)
+
 
 사진에서 보면 Client는 `data`타입으로 보내나, **Server는 `string`타입으로 보내는 것**을 알 수 있는데요.
 
@@ -241,7 +245,8 @@ URLSession을 사용하면서 WireShark로 패킷을 확인해보았습니다.
 
 ### 혼자하기 일 때와 함께하기일 때 소켓 연결을 하는 것은 과연 올바를까?
 
-![세션 화면](https://prod-files-secure.s3.us-west-2.amazonaws.com/c31c4c67-9570-4e4c-9747-ddf9fe1f0ffc/0deeb54b-eeb7-49bc-b2b1-c350b5fdd140/Untitled.png)
+
+![](https://file.notion.so/f/f/c31c4c67-9570-4e4c-9747-ddf9fe1f0ffc/0deeb54b-eeb7-49bc-b2b1-c350b5fdd140/Untitled.png?id=4fd72256-b906-4b97-8a45-cb820b1b9a0c&table=block&spaceId=c31c4c67-9570-4e4c-9747-ddf9fe1f0ffc&expirationTimestamp=1703080800000&signature=FZCch7_TQRGzCTh5UIEfpudgPzAyMdeMkM8RQHN9cJs&downloadName=Untitled.png)
 
 세션 화면
 
