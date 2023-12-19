@@ -246,7 +246,7 @@ URLSession을 사용하면서 WireShark로 패킷을 확인해보았습니다.
 ### 혼자하기 일 때와 함께하기일 때 소켓 연결을 하는 것은 과연 올바를까?
 
 
-![](https://file.notion.so/f/f/c31c4c67-9570-4e4c-9747-ddf9fe1f0ffc/0deeb54b-eeb7-49bc-b2b1-c350b5fdd140/Untitled.png?id=4fd72256-b906-4b97-8a45-cb820b1b9a0c&table=block&spaceId=c31c4c67-9570-4e4c-9747-ddf9fe1f0ffc&expirationTimestamp=1703080800000&signature=FZCch7_TQRGzCTh5UIEfpudgPzAyMdeMkM8RQHN9cJs&downloadName=Untitled.png)
+<img src="https://file.notion.so/f/f/c31c4c67-9570-4e4c-9747-ddf9fe1f0ffc/0deeb54b-eeb7-49bc-b2b1-c350b5fdd140/Untitled.png?id=4fd72256-b906-4b97-8a45-cb820b1b9a0c&table=block&spaceId=c31c4c67-9570-4e4c-9747-ddf9fe1f0ffc&expirationTimestamp=1703080800000&signature=FZCch7_TQRGzCTh5UIEfpudgPzAyMdeMkM8RQHN9cJs&downloadName=Untitled.png" width="30%"/>
 
 세션 화면
 
