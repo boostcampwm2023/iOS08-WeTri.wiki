@@ -100,6 +100,8 @@ struct EventPublisher: Publisher {
 }
 ```
 
+<br/><br/>
+
 ### (3) Subscription을 채택한 EventSubscription
 
 EventSubscription을 통해서 UIControl에서 Event가 발생하게 된다면 subscriber 에게 값을 전달(receive)합니다. 이 때 전달하는 값은 UIControl입니다.
@@ -145,7 +147,7 @@ class EventSubscription<EventSubscriber: Subscriber>:
 }
 ```
 
-<br/>
+<br/><br/>
 
 ### (4) 활용
 
