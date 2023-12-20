@@ -2,6 +2,8 @@
 
 “**UIKit은 왜 RxSwift가 Combine보다 좋을까?”에 대한 근본적인 질문부터 시작합니다**.
 
+<br/>
+
 ## 2. RxSwift
 
  RxSwift는 모두들 알다 시피 UIButton이나 UISlider UITextField와 같은 위젯에 대해서 wrapperProperty를 통해서 접근 가능하게 합니다. 만약 RxSwift를 사용한다면 다음과 같이 쉬운 방식으로 Button 을 binding할 수 있습니다.
@@ -14,11 +16,16 @@ button.rx.tap
   .disposed(by: disposeBag)
 ```
 
+
 UIButton이나 다른 Control에 관해서 편하게 관리할 수 있다는 이점이 있습니다. 값이 동적으로 바뀔 때 간단하게 observe할 수 있습니다. 이는 예전부터 시행된 방식으로 RxSwift는 업계표준이 되었다고 할 만큼 채용공고에 우대사항과 자격사항으로 심심치 않게 찾아볼 수 있습니다.
+
+<br/>
 
 ## 3. Combine의 등장과 UIKit에서 불편함
 
 Combine의 등장은 ThirdParty였던 RxSwift를 종식시킬수 있을 것이라 생각되었을 것입니다. Apple에서 공식으로 제공하는 Framework이다 보니, RxSwift에 편한 기능들을 UIKit 의 Component에 옮길 수 있을 것이라 생각했습니다. 하지만 몇 해를 지나도 그런 일은 일어나지 않았습니다. 이로 인해서 UIKit에서 RxSwift처럼 쉽게 UIButton에 옵저빙을 하는 것에 대해서 다른 코드들이 필요하게 되었습니다. 이렇게 다른 부수적인 작업들 때문에 UIKit에 Combine은 불편하다 라는 인식이 전반적으로 깔린 것 같습니다.
+
+<br/>
 
 ## 4. 이제는 RxSwift → Combine
 
@@ -28,6 +35,8 @@ Combine의 등장은 ThirdParty였던 RxSwift를 종식시킬수 있을 것이�
 2. SwfitUI로 혼용 혹은 전환
 
 많은 팀들이 UIKit과 SwfitUI를 혼용 혹은 SwiftUI로 전환할려는 노력을 한다고 들었습니다. 그렇게 된다면 사실상 RxSwift와 Combine을 혼용하여 활용하게 되는 것이 통일성 측면에서 나쁘게 느껴질 것입니다.
+
+<br/>
 
 ## 5. Combine은 UIKit에서 어떻게 불편한 것인가?
 
@@ -39,6 +48,8 @@ Combine의 등장은 ThirdParty였던 RxSwift를 종식시킬수 있을 것이�
     .map { ($0.object as? UITextField)?.text  ?? "" }
     .eraseToAnyPublisher()
 ```
+
+<br/>
 
 ## 6. TNCombineCocoa란
 
@@ -131,6 +142,8 @@ class EventSubscription<EventSubscriber: Subscriber>:
 }
 ```
 
+<br/>
+
 ### (4) 활용
 
 UIControl을 상속받은 객체에 한해서 접근하여 사용할 수 있습니다. publisher(UIControl.Event)로 접근하여 편하게 사용하면 됩니다. 이 때 뱉는 값은 UIControl 스스로 입니다. 이를 적절한 Operator을 활용하여 값을 변환하면 됩니다.
@@ -168,7 +181,7 @@ UIControl을 상속받은 객체에 한해서 접근하여 사용할 수 있습�
     
 <img width="470" alt="Untitled 3" src="https://github.com/boostcampwm2023/iOS08-WeTri/assets/56383948/4d066dad-4446-4369-af74-8e77aff04045">
 
-    
+<br/><br/>
 
 ## 7. 결론
 
