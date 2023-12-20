@@ -59,11 +59,11 @@ button.rx.tap
 
 먼저 `publisher`를 정의합니다. 이 함수는 `UIControl.Event`에 따라 동작하는 함수 예정입니다.
 
-1. UIControl에 Extension하여 사용할 수 있게 합니다.
+1. `UIControl`에 `Extension`하여 사용할 수 있게 합니다.
     
     eg) `button.pbulisher(.touchupInside)`
     
-2. 그 다음 EventPubilsher라는 것을 리턴하게 됩니다. 이 EventPublisher는 Publisher Protocol을 채택합니다.
+2. 그 다음 `EventPubilsher`라는 것을 리턴하게 됩니다. 이 `EventPublisher`는 `Publisher Protocol`을 채택합니다.
 
 ```swift
 extension UIControl { // (1)
@@ -72,15 +72,17 @@ extension UIControl { // (1)
   }
 }
 ```
-<br/>
+
+<br/><br/>
+
 
 ### (2). Publisher를 채택한 EventPublisher
 
-위 함수에서 리턴하는 EventPublisher를 새로 생성합니다. Publisher의 Protocol을 채택하기 위해서 몇가지 준비가 필요합니다. 
+위 함수에서 리턴하는 `EventPublisher`를 새로 생성합니다. `Publisher`의 `Protocol`을 채택하기 위해서 몇가지 준비가 필요합니다. 
 
-(1) 가장 기본적인 output과 failure를 생성하는 부분입니다. 내보내는 값이 UIControl 입니다. 왜냐하면 우리가 Publisher할 객체는 Event가 아니라 Event를 내보내는 UIContro입니다. 또한 Output은 가장 기본적으로 널리 사용되는 Never로 처리했습니다.
+(1) 가장 기본적인 `output`과 `failure`를 생성하는 부분입니다. 내보내는 값이 `UIControl` 입니다. 왜냐하면 우리가 `Publisher`할 객체는 `Event`가 아니라 `Event`를 내보내는 `UIControl`입니다. 또한 `Output`은 가장 기본적으로 널리 사용되는 `Never`로 처리했습니다.
 
-(2) 그리고 각 UIControl 과 UIControl.Event를 내부 property로 생성합니다. 이렇게 생각한 이유는 Subscription이 Publisher로 부터 Subscriptor에게 Event가 있을 때 값을 전달해야하기 때문입니다. 정리하자면 publisher가 값을 emit할 때 subscriptor가 값을 받기 위해서 subscription이 필요하게 됩니다. 이 Subscription에서 addtarget을 통해서 특정 이벤트가 발생 할 시 subscriber에게 값을 전달 하려 합니다.
+(2) 그리고 각 `UIControl` 과 `UIControl.Event`를 내부 `property`로 생성합니다. 이렇게 생각한 이유는 `Subscription`이 `Publisher`로 부터 `Subscriptor`에게 `Event`가 있을 때 값을 전달해야하기 때문입니다. 정리하자면 `publisher`가 값을 `emit`할 때 `subscriptor`가 값을 받기 위해서 `subscription`이 필요하게 됩니다. 이 `Subscription`에서 `addtarget`을 통해서 특정 이벤트가 발생 할 시 `subscriber`에게 값을 전달 하려 합니다.
 
 ```swift
 struct EventPublisher: Publisher {
