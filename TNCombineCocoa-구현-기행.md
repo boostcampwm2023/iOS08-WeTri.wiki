@@ -6,7 +6,7 @@
 
 ## 2. RxSwift
 
- RxSwift는 모두들 알다 시피 UIButton이나 UISlider UITextField와 같은 위젯에 대해서 wrapperProperty를 통해서 접근 가능하게 합니다. 만약 RxSwift를 사용한다면 다음과 같이 쉬운 방식으로 Button 을 binding할 수 있습니다.
+ `RxSwift`는 모두들 알다 시피 `UIButton`이나 `UISlider` `UITextField`와 같은 위젯에 대해서 `wrapperProperty`를 통해서 접근 가능하게 합니다. 만약 `RxSwift`를 사용한다면 다음과 같이 쉬운 방식으로 `Button`의 이벤트를 `binding`할 수 있습니다.
 
 ```swift
 button.rx.tap
@@ -17,30 +17,30 @@ button.rx.tap
 ```
 
 
-UIButton이나 다른 Control에 관해서 편하게 관리할 수 있다는 이점이 있습니다. 값이 동적으로 바뀔 때 간단하게 observe할 수 있습니다. 이는 예전부터 시행된 방식으로 RxSwift는 업계표준이 되었다고 할 만큼 채용공고에 우대사항과 자격사항으로 심심치 않게 찾아볼 수 있습니다.
+`UIButton`이나 다른 `Control`에 관해서 편하게 관리할 수 있다는 이점이 있습니다. 값이 동적으로 바뀔 때 간단하게 `observe`할 수 있습니다. 이는 예전부터 시행된 방식으로 `RxSwift`는 업계표준이 되었다고 할 만큼 채용공고에 우대사항과 자격사항으로 심심치 않게 찾아볼 수 있습니다.
 
 <br/>
 
 ## 3. Combine의 등장과 UIKit에서 불편함
 
-Combine의 등장은 ThirdParty였던 RxSwift를 종식시킬수 있을 것이라 생각되었을 것입니다. Apple에서 공식으로 제공하는 Framework이다 보니, RxSwift에 편한 기능들을 UIKit 의 Component에 옮길 수 있을 것이라 생각했습니다. 하지만 몇 해를 지나도 그런 일은 일어나지 않았습니다. 이로 인해서 UIKit에서 RxSwift처럼 쉽게 UIButton에 옵저빙을 하는 것에 대해서 다른 코드들이 필요하게 되었습니다. 이렇게 다른 부수적인 작업들 때문에 UIKit에 Combine은 불편하다 라는 인식이 전반적으로 깔린 것 같습니다.
+`Combine`의 등장은 `ThirdParty`였던 `RxSwift`를 종식시킬수 있을 것이라 생각되었을 것입니다. `Apple`에서 공식으로 제공하는 `Framework`이다 보니, `RxSwift`에 편한 기능들을 UIKit 의 `Component`에 옮길 수 있을 것이라 생각했습니다. 하지만 몇 해를 지나도 그런 일은 일어나지 않았습니다. 이로 인해서 `UIKit`에서 `RxSwift`처럼 쉽게 `UIButton`에 옵저빙을 하는 것에 대해서 다른 코드들이 필요하게 되었습니다. 이렇게 다른 부수적인 작업들 때문에 UIKit에 Combine은 불편하다 라는 인식이 전반적으로 깔린 것 같습니다.
 
 <br/>
 
 ## 4. 이제는 RxSwift → Combine
 
-2023년 현재 많은 회사들이 자격 요견으로 SwiftUI라는 기술을 우대조건을 걸고 있습니다. 또한 RxSwift의 우대사항 옆에 항상 Combine에 관한 문구 또한 따라다니게 되었습니다. 근본적인 질문으로 다시 회귀하게 되면, 왜 불편하다는 Combine을 굳이 UIKit의 활용해야 할까요? 이는 두가지 이유가 있다고 생각합니다.
+2023년 현재 많은 회사들이 자격 요견으로 `SwiftUI`라는 기술을 우대조건을 걸고 있습니다. 또한 `RxSwift`의 우대사항 옆에 항상 `Combine`에 관한 문구 또한 따라다니게 되었습니다. 근본적인 질문으로 다시 회귀하게 되면, 왜 불편하다는 `Combine`을 굳이 `UIKit`의 활용해야 할까요? 이는 두가지 이유가 있다고 생각합니다.
 
 1. RxSwift보다 더 좋은 성능
 2. SwfitUI로 혼용 혹은 전환
 
-많은 팀들이 UIKit과 SwfitUI를 혼용 혹은 SwiftUI로 전환할려는 노력을 한다고 들었습니다. 그렇게 된다면 사실상 RxSwift와 Combine을 혼용하여 활용하게 되는 것이 통일성 측면에서 나쁘게 느껴질 것입니다.
+많은 팀들이 `UIKit`과 `SwfitUI`를 혼용 혹은 `SwiftUI`로 전환할려는 노력을 한다고 들었습니다. 그렇게 된다면 사실상 `RxSwift`와 `Combine`을 혼용하여 활용하게 되는 것이 통일성 측면에서 나쁘게 느껴질 것입니다.
 
 <br/>
 
 ## 5. Combine은 UIKit에서 어떻게 불편한 것인가?
 
-처음 질문은 다음과 같이 시작합니다. 어떻게 불편한 것이지? 실제 코드로 보겠습니다. 다음은 NotificationCenter를 활용한 Publisher 코드 입니다. UITextField.textDidChangeNotification의 Notification에 대한 Publisher를 만드는 것 입니다. 이는 필연적으로 NotificationCenter을 거쳐야 된다는 단점이 있습니다. (동기로 진행된다던가, 전역적으로 사용하는 NotificationCenter를 사용해야할까 라던가…) 또한 모든 UIControl.Event를 NotificationCenter에서 처리할 수 없습니다.
+처음 질문은 다음과 같이 시작합니다. **어떻게 불편한 것이지?** 실제 코드로 보겠습니다. 다음은 `NotificationCenter`를 활용한 `Publisher` 코드 입니다. UITextField.textDidChangeNotification의 Notification에 대한 Publisher를 만드는 것 입니다. 이는 필연적으로 `NotificationCenter`을 거쳐야 된다는 단점이 있습니다. (동기로 진행된다던가, 전역적으로 사용하는 `NotificationCenter`를 사용해야할까 라던가…) 또한 모든 `UIControl.Event`를 `NotificationCenter`에서 처리할 수 없습니다.
 
 ```swift
  NotificationCenter.default
@@ -51,13 +51,13 @@ Combine의 등장은 ThirdParty였던 RxSwift를 종식시킬수 있을 것이�
 
 <br/>
 
-## 6. TNCombineCocoa란
+## 6. CombineCocoa란
 
-이로 인해서 TNCombineCocoa라는 독자적 라이브러리를 고민하게 되었습니다. 코드는 단순합니다. 
+이로 인해서 CombineCocoa라는 독자적 라이브러리를 고민하게 되었습니다. 코드는 단순합니다. 
 
-### (1). publisher 함수 정의
+### (1). `publisher` 함수 정의
 
-먼저 publisher를 정의합니다. 이 함수는 UIControl.Event에 따라 동작하는 함수 예정입니다.
+먼저 `publisher`를 정의합니다. 이 함수는 `UIControl.Event`에 따라 동작하는 함수 예정입니다.
 
 1. UIControl에 Extension하여 사용할 수 있게 합니다.
     
@@ -72,6 +72,7 @@ extension UIControl { // (1)
   }
 }
 ```
+<br/>
 
 ### (2). Publisher를 채택한 EventPublisher
 
