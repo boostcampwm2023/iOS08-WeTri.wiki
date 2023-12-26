@@ -2,7 +2,7 @@
 
 - [🎨 Design](<https://www.figma.com/file/mdQjWE77tukzn1JKtXVJNX/%EA%B8%80%EC%9B%94(%E6%96%87)?type=design&node-id=0%3A1&mode=design&t=YAotwISE8RGkzl89-1>)
 - [📋 Planning](<https://www.figma.com/file/VG6aMYpY004mrYELzuKDIu/%EA%B8%80%EC%9B%94(%E6%96%87)-%EA%B8%B0%ED%9A%8D?type=whiteboard&node-id=0%3A1&t=DxUhnNDlejW51yg6-1>)
-- [🎙️ Backlog](https://docs.google.com/spreadsheets/d/12NRiktz5iOaP4Dwn1PdOP74_Yoo6Xv41HJLkDv3wHhE/edit#gid=0)
+- [🎙️ Backlog_v0.1](https://docs.google.com/spreadsheets/d/12NRiktz5iOaP4Dwn1PdOP74_Yoo6Xv41HJLkDv3wHhE/edit#gid=0)
 
 ---
 
