@@ -12,7 +12,7 @@
 
 실제 어플리케이션을 통한 폴리라인을 그리면서 튀는 값을 발견했습니다. 만약 이를 수정하게 된다면 미래에 다른 앱으로 거리를 측정할 때 좋은 영향을 미칠 것이라 생각했습니다.
 
-   ![image](https://github.com/boostcampwm2023/iOS08-WeTri/assets/103064352/6368b3c7-afa5-4fae-b974-92d1167ac3b3)
+<img src="https://github.com/boostcampwm2023/iOS08-WeTri/assets/103064352/6368b3c7-afa5-4fae-b974-92d1167ac3b3" width="300" height="500">
 
 <br/>
 
@@ -33,6 +33,7 @@
 
 
 <br/>
+
 ### 칼만 필터의 가정
 
 GPS 칼만 필터를 구현함에 있어서, 일반적으로 GPS 측정값은 리니어 하며, 가우시안 분포를 따른다고 가정합니다. 
@@ -42,9 +43,10 @@ GPS 칼만 필터를 구현함에 있어서, 일반적으로 GPS 측정값은 �
 
 ### 칼만필터는 어떻게 업데이트 될까?
 
-![image](https://github.com/boostcampwm2023/iOS08-WeTri/assets/103064352/af52b776-ed8d-4e0a-980d-d358d1a209af)
+<img src="https://github.com/boostcampwm2023/iOS08-WeTri/assets/103064352/af52b776-ed8d-4e0a-980d-d358d1a209af" width="450" height="500">
 
-<br/><br/>
+
+<br/><br/><br/><br/><br/><br/>
 
 # 3. 실제 칼만 필터 구현해 보기
 
@@ -150,7 +152,7 @@ $$
 
 아래는 heading을 45로 하고 최대 오차가 날 수 있게 세팅을 했습니다. 빨간색 점은실제 데이터고 초록색 점은 오타가 있는 데이터 입니다. 마지막으로 파란색 점은 실제 보정한 값 입니다. 3차원 평면에서 볼 수 있듯이 실제 보정한 값이, 빨간색 점 보다 가깝게 위치한 모습입니다.  데이터상으로 약 **10퍼센트정도** 오차를 잡아주는 모습을 보았습니다. 
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/c31c4c67-9570-4e4c-9747-ddf9fe1f0ffc/7ddc987a-fa61-4973-99b2-407714336a13/Untitled.png)
+![image](https://github.com/boostcampwm2023/iOS08-WeTri/assets/103064352/346a1572-a12e-400e-a3d2-a7a8b7380b5e)
 
 
 <br/><br/>
@@ -184,14 +186,13 @@ GPS는 가우시안 분포를 따르지 않을 수 있음, 또한 linear하지 �
 
 ### 레퍼런스
 
-[[[칼만필터] 칼만필터의 개념과 동작 원리[1/2]](https://pajamacoder.tistory.com/8)](https://pajamacoder.tistory.com/8)
+[칼만필터의 개념과 동작 원리[1/2]](https://pajamacoder.tistory.com/8)
 
-[[칼만필터](https://velog.io/@pke0730/%EC%B9%BC%EB%A7%8C%ED%95%84%ED%84%B0)](https://velog.io/@pke0730/칼만필터)
 
-[[Part 3) 칼만 필터 응용 - Ch10. 영상 속의 물체 추적하기](https://velog.io/@bbirong/Part-3-%EC%B9%BC%EB%A7%8C-%ED%95%84%ED%84%B0-%EC%9D%91%EC%9A%A9-Ch10.-%EC%98%81%EC%83%81-%EC%86%8D%EC%9D%98-%EB%AC%BC%EC%B2%B4-%EC%B6%94%EC%A0%81%ED%95%98%EA%B8%B0)](https://velog.io/@bbirong/Part-3-칼만-필터-응용-Ch10.-영상-속의-물체-추적하기)
+[[Part 3) 칼만 필터 응용 - Ch10. 영상 속의 물체 추적하기](https://velog.io/@bbirong/Part-3-%EC%B9%BC%EB%A7%8C-%ED%95%84%ED%84%B0-%EC%9D%91%EC%9A%A9-Ch10.-%EC%98%81%EC%83%81-%EC%86%8D%EC%9D%98-%EB%AC%BC%EC%B2%B4-%EC%B6%94%EC%A0%81%ED%95%98%EA%B8%B0)
 
-[[칼만 필터(Kalman Filter)란?](https://ds1222.tistory.com/entry/%EC%B9%BC%EB%A7%8C-%ED%95%84%ED%84%B0Kalman-Filter%EB%9E%80)](https://ds1222.tistory.com/entry/칼만-필터Kalman-Filter란)
+[칼만 필터(Kalman Filter)란?](https://ds1222.tistory.com/entry/%EC%B9%BC%EB%A7%8C-%ED%95%84%ED%84%B0Kalman-Filter%EB%9E%80)
 
-[[simd_double4x4 | Apple Developer Documentation](https://developer.apple.com/documentation/accelerate/simd_double4x4)](https://developer.apple.com/documentation/accelerate/simd_double4x4)
+[simd_double4x4 | Apple Developer Documentation](https://developer.apple.com/documentation/accelerate/simd_double4x4)
 
-[[GitHub - Hypercubesoft/HCKalmanFilter: HCKalmanFilter is Swift implementation of Kalman filter algorithm intended to solve problem with GPS tracking](https://github.com/Hypercubesoft/HCKalmanFilter)](https://github.com/Hypercubesoft/HCKalmanFilter)
+[GitHub - Hypercubesoft/HCKalmanFilter: HCKalmanFilter is Swift implementation of Kalman filter algorithm intended to solve problem with GPS tracking](https://github.com/Hypercubesoft/HCKalmanFilter)
